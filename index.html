@@ -253,6 +253,14 @@ h1+.lead{margin-top:0}
 @media(max-width:900px){body{padding-bottom:0}footer{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}}
 @media(max-width:520px){#v-contact .wrap>div>p>.btn{width:100%}}
 .cal td:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+/* install-as-app notice */
+.install{position:fixed;left:12px;right:12px;bottom:calc(70px + env(safe-area-inset-bottom,0px));z-index:25;display:flex;align-items:center;gap:12px;padding:10px 8px 10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 28px rgb(0 0 0/.14);max-width:420px;margin-inline:auto}
+.install img{width:40px;height:40px;border-radius:50%;flex:none}
+.install p{margin:0;flex:1;font-size:14px;line-height:1.5}.install p b{display:block;font-size:15px}
+.install .btn{min-height:44px;padding:4px 14px;font-size:14px;flex:none}
+.install .x{flex:none;width:44px;height:44px;border:0;background:none;color:var(--soft);font:24px/1 sans-serif;cursor:pointer}
+@media(min-width:901px){.install{left:auto;right:20px;bottom:20px;margin:0}}
+@media(prefers-reduced-motion:no-preference){.install{animation:drop .3s ease-out}}
 </style>
 </head>
 <body>
@@ -844,6 +852,33 @@ void main(){
 <script>
 /* installed-app support; only on the hosted site */
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+<script>
+/* small "install as app" notice. Android shows an install button; iPhone shows the two steps.
+   Closing it is remembered on that phone. Never shown inside the installed app. */
+(() => {
+ const KEY = 'nrncInstallClosed';
+ const store = v => { try { if (v) localStorage.setItem(KEY, '1'); else return localStorage.getItem(KEY); } catch (e) {} };
+ if (store() || navigator.standalone || matchMedia('(display-mode: standalone)').matches) return;
+ let box, ask;
+ const close = () => { box?.remove(); store(true); };
+ const show = () => {
+  if (box) return;
+  box = document.createElement('div'); box.className = 'install';
+  box.setAttribute('role', 'region'); box.setAttribute('aria-label', 'एप इन्स्टल');
+  box.innerHTML = '<img src="icon-192.png" alt=""><p><b>NRNC एप राख्नुहोस्</b><span></span></p>' +
+   (ask ? '<button type="button" class="btn">इन्स्टल</button>' : '') + '<button type="button" class="x" aria-label="बन्द गर्नुहोस्">×</button>';
+  box.querySelector('img').src = document.querySelector('.logo img').src;
+  box.querySelector('span').textContent = ask ? 'फोनको स्क्रिनबाट सिधै खोल्नुहोस्।' : 'Share थिचेर “Add to Home Screen” छान्नुहोस्।';
+  box.querySelector('.x').addEventListener('click', close);
+  box.querySelector('.btn')?.addEventListener('click', () => { ask.prompt(); close(); });
+  document.body.append(box);
+ };
+ addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; setTimeout(show, 2500); });
+ addEventListener('appinstalled', close);
+ const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+ if (ios) setTimeout(show, 2500);
+})();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
