@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="NRNC">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>न्यू रिभाइभल नेपाली चर्च | NRNC</title>
+<title>न्यू रिभाइभल नेपाली मण्डली | NRNC</title>
 <meta name="claude:search" content="A phone-first preview of a Nepali-language church website. Visitors see service times, a newcomer guide, a monthly calendar of regular services and prayers, notices and contact details, and can fill in prayer request, new guest introduction, contact and newsletter forms. Plain white layout with real church photos, near-black type with a thread of gold, with Devanagari type and the church logo in the header. Also called a church homepage mock-up or ministry site prototype.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;800&display=swap" rel="stylesheet">
@@ -213,6 +213,7 @@ summary::before{content:"+";font-size:22px}details[open] summary::before{content
 .timeline li::before{content:"";position:absolute;left:7px;top:26px;width:14px;height:14px;box-sizing:border-box;border-radius:50%;background:var(--card);border:4px solid var(--violet);z-index:1}
 .timeline li::after{content:"";position:absolute;left:13px;top:0;bottom:0;width:2px;background:var(--line)}.timeline li:first-child::after{top:33px}.timeline li:last-child::after{bottom:auto;height:33px}
 .timeline h3,.timeline p{margin:0}.timeline h3{padding-top:18px;color:var(--violet)}.timeline p{margin-top:6px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.when li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}#transport li{display:block}#transport li span{display:block;font-size:14px;color:var(--soft)}
 footer{background:var(--card);border-top:1px solid var(--line);padding:clamp(48px,6vw,88px) var(--g)}
 footer h2{font-size:22px}
 footer form{max-width:440px}
@@ -237,7 +238,7 @@ footer form{max-width:440px}
 <body>
 <header>
  <div class="bar">
-  <a class="logo" href="#home"><img src="data:image/jpeg;base64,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" alt="NRNC logo"><span>न्यू रिभाइभल<br>नेपाली चर्च</span></a>
+  <a class="logo" href="#home"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCACgAKADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD7LooooAKKKKACiuc17xv4Z0TxHpnh3UdVgh1PU5DHbQswXJAzyxwAcdBnJyMA1HocmsL451u21O/We28i3msI44/LWNGMiupGTuYMgyxPQjgUAdEZg9p9otts4ZN8e1xh+MjB6YPrXKfDPxlN4wGvfaNMGmTaPqsumS2zTCSQPGASxIAGGDAjGeK8u8I+Jr74XC2l1F77UPhzqTqy38sTE6HcyscxscZe2Lk4YDCE4yRXTeFmvtL+Nfi3UdG0q81TQNfsLS9FzaoPJW9jDROgdyqktGEbIJHHNAHqWqWgvtPntGmuIRKhXzLeUxyL7qw5Brw/QPEmv2ehHwB481K5lu9U015/DPiJJGia+PlFhC7KRtuYyf8AgYAI56+x6LNrl1oJl1Gzg0/U2aTERl85EG87MsuM/LtzjHOfrXOXHw6sdY+GCeBfFV0mqwxQrFFdxQ+RLEyD5JU+ZtsinkMD+GM0Act8W7i50rwf4Bt9L1LUbGe+17T7R5rWeTzXhkBecHBJbcqn1PpXY+FbjTb3xXeNpniDWLr7HbBLmxut/lRNI2UceYobdhHHUjB7VU8U+A7vWbzwhcJrqRr4ZuEuo4pLTeLmVYmiBchxgYYnAHX1rUkHjOGPV5xbaNcz+Qq6ckUjx7n+bPmswOACVwB796AOK0n4l+IF8MeM/Fdzp9hf6F4b1O6to2iYw3F1b2+PNlGcoWB3AD5Q2zqM16da6vp8+k2WqfaFitr1YmgaU7C3m42DB/iO4DHXNeS+GPB/h3wj8ELGw8faVfXDWsZl1S3Tzp47q5LGRyY4mKSKXPBYYPGcVX8fy6td+NvhlJrFk9p5/iZZLaCKdZLeKJbSZlU7T80nQk4wMYU4GSAe40V5/wDFPxhqmi614Y8NeFore88Raze/LbT/AOqW0QZnmlI+ZVUEYI5LEDnkV3kLv5MZuRHHKwAZVfK7vQEgZ/IUASUUUUAFFFFABRRRQAVyuraxJrOqap4R0bUZtJ1OGyWb7c1rv272ZQYlfCyFSvJ5CkqOSeIvGd1rut6bfaX4C1vRLfV7SZY7prve/knCv5ZVCCpdSPm7A5AJ5HC6p8Qdc0LUNNvPiH4G1DQ7qzm8r+1tNJvtOmikIWRWdcPEOFf51xmMc0AWPAMth428Oaj8KfibpNrP4g0RFS+glyVvYukV9Cx+b5upYHKtkccVr+BvCXjTwt4nksJdeXXPDaafLFpt3ffNfWj70KQzEEeegAba3DdQexroPEvgfRPEPizRfE96JVu9JSVYXt5GiaVZAAUdlILR9Ts6E89Mg+cfEb47adHq8/g/wNc213rsitFBezANaLcfwxA5G5m5UN90MVBzk4zqVY01eTOrC4Otip8tJX79l5s7xk8KfD7wVZ2nifXonsLLBhn1V0LFl6BVAGSM8AAkV5V4z/am0G0d4PCmhXWquOBc3TfZ4vqFwXI+oWvmDxNq+veINamv/El/eXuobirtdMdyEHBUL/Bg8bQBiqKRe1eZVx8n8Gh95geEsNTSliHzvy0X+b/rQ93X49fEfxJoHiGWyurDSbywhivYltLQNmAPsmGZN2SPMjbPorV59L8WPijdygHxtrO9mwFidUyT0ACqKq/Cu7ttO8d6Yb/H9n3btYXoPQwTqYnz9A+fwqE6Nc6F47TRrsf6RYaqlvIfUpMBn8cZ/GuV16knrJnq0sBg6FScFSjtdaL0a+VvxOstfFvx6t3DR3/jRiP+eljJIPyaM16J4Y+KHxnsvBV/qeoaNc6re2+o20EUNzo8kbPE8cpc4jVScFU+bHGfevqAD60uK9VYWa2mz4evntCsrSw0P6+R4R4f/aL0+GeGy8d+FdX8NTyLkSmJ3iYZwW2lVcD6Bq9Bk0zwZ8QTpHiXStSju59Km8/T7yzuSywSbSuGjzt5ViCGXOD2rwX9tRN3jvQz6aW3/o01414V1jxB4e1iK+8NahdWV+WCoYG/1hJwFZejAnAwQaweNlSqOE9Uj1IcO0MfhI4ih7kmr23X+f5+h9gaJpc/hHx/rvjLxtNJqWo6vJFYaZdWVo7Q21qMCO2CgsY2aQkksdpJX5u1VviPqmo+PfGsPwx8K3k1pBYyQ3vibVrc4eyRWDxW8T9p3IByOVUZ71P4d+L+gyeL7jwH4nlit9TthHbNeMALa6n8tfNQf3DvLKAeDjrniu68I+E9C8KJqEegWMdlDf3bXk0UYG3zWADEd8HHTt2wOK76dWNRXiz5DEYWrh2lUVrq6813Rr2UJtrSKB7iWcooXzJSC7e5IABP4VNXj8N/44+I/wAQNcsdH16fwr4Q8PXp0+W4tIY3vNRukAMgVpFZY41yBkAkn9O30nV30zxUng++vrzU7h7L7ZBcvAN+wOUIlMahAc4IbC7uRjK5OhznU0UUUAFZHjG51u18OXsnhvTotQ1fymFpDNMI4/MwcF2PRQeuOT075rXNeH+J/GCa7Nrnifw98VoNMj8KyuH0iCOOSOURNhzcggyMJCCqlMAAqRk5oAu+A/FcHiW7s/C2mLdeDvEenTG71yxvUQ3b9dwXPE6ysdxlGQAOxKkeleHNWn1ZtQMtg0Nrb3TQW1yXBW7QdXUdQA25eeu3I4IrzTUrrwD8Z9b0+107StZupNNkFymvx2M9mLZVYExJOwRm8wZXauRgk9hVD9qHxlf6P4Sm8I+DwpvWtw2oi1cebZWWMZCDkBsbSw+6vXGQazq1FTi5M6sHhZ4utGlDr+Hmee/tLfG+bVrm58GeDbwx6bGTFf38LYNyehjjI6RjoWH3ug46/PUUeMcY+nFLDH0xjHbFWo0UDLED6nFeDWrSqS5pH67gMBRwNFUqS9X1b7s7bV7P/hM/DMviy2UNrmmoq69Ev3riP7qXoHr0WT3w38Rrj0ira8E6/c+F/ENrrNi0MjxErLC7ApPE3DxOO6sOPyPaum+I/hbT9O+x+JvDb+b4Y1gGSzYnJtpP47d/RlOceoHtWDZEJ/V6ioy+F/D/API/qvLTocMsR7HB7H0r1P4j2w1PW/BvjiJTt1+C2Ny3b7XC6Ry/icKfzrzhFT++n/fQr1/4cwL4m+E1/oylZL3w9q0Gp2wBy3lOwEgHtw5+uKUZamOYz9lyVuidn6S0/Ox9biigUV9UfkJ8sftkpu8caJ/2DG/9GmuE+CGkwXPjlNXvkzp+g28mq3Oen7oZQfi+38q9D/bAVT410XJUf8S1up/6amudsLdPDfwA1HUXZUu/FN6lpCScH7NESWI9iQ/5ivnMW/38j9KwNRrKaVNbz91fNu/3K7PJ9Unn1LULrULo757qV5pSecs7Fj+pr3/9nT4yzW81t4O8X3ZkgciLT7+ZuYz0WKRj1B6Kx6dDxgjwV1T++n/fQrovh34RXxTqsxvLlbPRNPjNxqt6T8sEI6gH++2MAfU9qihXlSleJ6eaYTDYjCuNdWS2fVdrf5ddj7ITSW8Majqeradd2dvpd/cfbL+C5BVYpSFV5UcdAwVSysMZBORk1xHib4nf2zq954W+E+mw69rtwTBdat5nlafZMFxl5x/rZFXJCJk8deDVj4HfFHS/HTal4fe2itZLTP2OB33tNZ8KpbcTlxwG/wB4e9M8XTaj4Yt9N+G/w78CvLeGP7Rp127pBYWSIwzNI6/MWVmAKAZYHqdxr6KlUjVipRPyrFYWrharpVVZo9I8MyakNItrXXJrSTV4YUF2bZjsduR5gB5UNtJAPTkZOM1qV5r4V8LT+C5rzxt408cX+qatcRLHfyuwhskjBJSKKHoiqzEg53HJz1Ir0qtDnGSvECsUjIDJlVViPm45AHfiuM8c/Czwb4uaG5vNN+wapbAC01TTW+zXdvjptkTsMfdbI9qy/i5rGlafr2inV9Vu9GtbRJLn+0ra8ij+ySsQkbSRucyRlfNBG1lHGccEWPB/xW8I6x4hi8Lp4o0XU9VkDGGXTpfMinx16ZEb452liD2J5AALWhi/+H/w91HUvGfiW7117BZp3u7gKrmFCREuFAXeVC5PUsx9q+GNY8Ua3rHjS68XS3k1vq1xcm5WaFyrQnoqqewVcKPYV9Pftr+JWsfBWmeGIJMSatc+ZOAesMODg+xcp/3zXybAnSvIx9W8uRdD9E4SwMYYaWIktZ6fJf5v8jvbCHQPHP7qZ7Pw74ob7suBHYai3owHFvKfUfIx7Ka9J/Zc8Lz6d8VNa0bxNoojuYNKJa3u4A2D5seGGcggjow4PrXg0KZ7A19L/sleKtX1PWbrw/qciXkFlpxe0nlXdPCvmIDEH6lOQcHpgVy4Vp1onbncKtHBVPZu8bbdVr0fbyfyfQ97/wCEc8P/APQD0z/wEj/wqcaRpQs/sY0yyFsX3+T5CbN3rtxjPvV2ivoOVdj8xdSb6mZ/wj2g/wDQF03/AMBI/wDCp7TS9Ms2ZrTT7S3ZxtYxQquR6HA5q5RRyrsDqTejYUUUUyCpe6Zp17Isl5YWty6jCtLCrkD0yRSS6Tpc0EVvLptnJDD/AKuNoFKp9BjA/CrlFLlRSnJdTM/4R/Qf+gLpv/gLH/hU0ekaVHbS2sem2SwSkGSNYECuR0yMYP41doo5V2G6k3uyjaaNpNpOJ7XS7KCUAgPFborDPXkDNUfHl1qGn+EtU1HR4rd9TgtZDatOMojkfebvtH3iB1C1uUjqroyOoZSMEEZBFCViXJy1Z5PD8HPDkn/E7+Jeu6h40vIl3vNrFx5dlAe5jt1IjQfXP1rvfBWvaNr+lPJod0bq1tJmtPM3FtxTAyGPLAjBDd+vNefeJvHnwo8L67caNqFveXWsWDBf7Ni0+4vXiBAZWRMMiKQQQQRwe1dF4A8b3XibxFd28ng3XfD1p9mWW2m1a1WCS7IbD4UMSAoZPvYPzUxHNePvBHi3xN49utVs9C8ASW0MUdtaXviDT5L25RQNzeXGCFVdzHqckg+1b3w38E+KfDWrTXmqeL7C8tbhP3mm2Ghx2VuH7SLhmYN2PqMZ6ZrK17xTpml2viazHxGs7DWxqf7mG61CHzLVMx4QRyfw7Szcj+LrgCul0HVtP1bxs8mjeK4tVtItNAmt7a7jmjSTzAFkO3OGKgjsOCcUAfPv7VNonib4rLY23iDSILvTrGKAWN7MbYkuTISsjDyySGXgsDxXkOs+E/EmgKr6xol9ZxN92dot0Lj1WRcoR9DW/wDtETNc/G7xQznO26SMfRYkFZHhLxZ4l8Mn/iR61eWUZPzQK+6F/wDejbKH8q+dxMr1JN9z9ay2lWo4KkqbT91aPTdX3X+TMuBcjIOR6ivRvgn44h+H/iK71afTZb9bizNuI45QhB3q2ckH+7inWfjTwrrJCeMvAthJK3Bv9GP2Of8A3ig+Rj+VbVl4B8FeJCD4O8dRQ3DfdsNZi8qT6BhgH8Aa54zlCSlF6hi8RTnTlSxdNqL36r71qvmkeiL+0fYt/wAynef+Bif/ABNeh+GviDY+KfDkmpeG7b7ZfQqDLp0s6xSofQkgj6HofUV80678L/G+h7nutCmuIV586zPnrj1+X5h+IrI0O/1LQ9VjvdOuZrK9gPDLww9QQeoPcHitv7RxC3f4HjVOH8vxNPmwrV/Vtej1/wCCe933x3WxvJbK+8G6hbXMR2yRS3Kqyn3G2u5t/G0eoeDrfxJo2my6hHIyiW3SQLJFzh88HJXqR3HIrzbR9c8K/FOxi0nxPbx6f4gRdsFzFhfMP+wT+sbZ9qd4Pstc+F3icWWqZufD2oyrH9riU7I5CcIxHVD2IPUdCcVUcfXv8WnojysRl2F5ORU+SrHXlbdpLyd/+D0PdRRRRX0R8mcb8RfiP4f8Balo1v4iM0FtqrSot0q7khZNn3wOdp3dQDjHNdXp97aahZQ3thcw3VtMu+KaFw6OvqCOCK+d/wBtjmTwYDyPMvP/AECKvHvh7468U+AL3zvDt6DZu26fTbglreX1IHVG/wBpce+a0qVMPDkhN8spK93tu1by23272PcwPD+Lx+DlisP73K2nHrsndd99t+1z7worzj4U/GHwv48CWSyHStbC5fTrpgGb1MbdJB9OfUCvR6U6coO0keJKLi3GSs0FFFFQI8u+I/he88TeL107Ubk6N4JigTUtWnhl8p9TuQ2yOF5MjZHGI0c/3iVHY1c8D6fr+qeMm8R6p430TXtMsbWS0sINKgCAmRkLSzsHYGTEYGFwvJIAzik+IvhHTfG/jnRtI8Uq914ft7Oa6TTzIVhu7oOigyAEbwiEkL0+YntUUngzwB4F8Q6PqXhuxsfDmq3d5HZrBZfuhfox+eN4gcPtXLhsZXZnOMggDrqx+Ht/4h1e2vfh+uqapHdn7XNLoP2nezKrA+eybT8rLxu+UccYpvwfufAeo6vrd54F8J/2RDbt9iuryCzigtrqRGJKoYz+8KEkFgMDOMmqfxcbxP4h8QReAPDthqFnpd1At34g1az2LL5DlkFvCWZcSSeWQXP3VHuK6LwwuqaNd6P4d0vwdHo3hq2haFWW5jcx7Uyi7EzgEg5YseSM5zmgD5F/aItmtvjd4nRhjfcpKPo0SGuNgHSveP2oPC/h8fE5dU1bxQdJbUbKNlj/ALMluNxjyhO5CB028VwFl4a+H7Y8z4m7f+4Bcf8AxVfOYmNqsl5n6zluOpvBUnZ/ClpGT2VuiOVgHIq9CoIAIBHvXbWXhP4at974qY/7gso/ma2bXwd8LjjPxTz/ANw9l/nXHJM1lmVJdJf+AS/yMTwj488W+HNqabrVx5C/8u8582LH+63T8MV6NZfFLw54gjWDxx4RtZ2Iwbm3jDke+Dhh+DGsq08FfCwj/kpm7/tmi/zFatr4G+FjY/4uDv8A+28K/wDstL3keRiqmX1Zc0qclLuoyT++xqQeAPh54oHneE/EMlrMeRB5m8qf9x8OPwNd14VtPFelouk+Ifs2uWXCx3kZ/eqOwkRvvD3BJ9c9a4e08B/DEOrR+NGZgcqRfwqR9OOK9C8IRaXakW2neK7jVlUcRTXsdwVH1A3D86uG54OYVnKnyqcppfzR1X/b252VFFFfWnyx86ftmrC9/wCB0uZWiga4uhJIq5KKViy2O+Bzj2q14C+AOh3fhRp9fvZptQuCxgns5wYVT+B14+cEYbn1xVH9tf8A1vgz/rpef+gxV4tpfibxfpukzWWjeIdZsLNFBdLe4dY4wxwDjooJOO2TXNj5UlUpKotOX7vekff8O4XHYjKJ/U6vI1N/P3Y2SfT8n5EPjPw8/h3XH0m6nR761bMhhfmBsnaNy9HxgnB4Jx1Br074W/H/AFzw95WmeNFm1vSxhVv0GbuAf7Y/5aj34b61y/wa8B6H8Qri40zUPGWo6V4gjLSG1a3jdbhM8vGzHLEfxA8jr0r1D/hl+0/6HrU//AKL/GuuhhauFfI6sZQetnzW16p8unqtH1TMM3zfKsfHkxVGca0dHJKKd/Nc2q8nquj6nunhjxDovibSYtW0HUrfULKX7ssLZwfQjqp9jg1qV4d4M+Ad/wCDtY/tXw98RtWs52x5qCyiMUw9JEzhh+o7EV7dCJFhQTOryBQGZV2gnuQMnH0zWteFOL/dyuvnp+C/rofD9Xb+vzOI+Imu+LNK1vT18PeA38V2yQvNcBLuK3e3k3BUZDJwxI8wEAggfWuf0bx+Ne8QaRb6t8JPEGm3d9OsUN/f2kElvGMFifOVmIOFOBjk4rc8ZR/FceJpbnwY/hZtKFtGht9YMwZ5QWLMjRfdGGUcjkrVDwJf/EyDWdK0DxT4R0Sx02GBs6hYai1yHaNMKuxkUoSTnd7Ed6wA9NwM5wM0UUUAeGftjeG21LwNZeIoI90ukXOJSB/yxlwpP4MEP518qQV+iGv6XZ63ol7pGoR+Za3kDwSr6qwwce9fAvi3w/e+FPFN/wCHtRB+0WcxjDYx5q9UcezKQfxrxsypWkprqfoXCWOVShLDSesdV6P/ACf5kFvWhCT61veFvhv4w1qAXiaW1hYYybzUXFtCB65bk/gDXV2fh34Y+Hvm8R+Lpdful62mjRny8+hk7/mK8lxZ71XMKMHyxfM+0Vd/ht87HDWaSzSrDCjyyscKiKWZvoBya9G8LfCnxhq+ySayXTLc877w7Wx7IMt+eKsQ/FfT9Fha28D+DdO0lMY8+4/eSt7nH9WNc7rPjrxZrpK6hrl20bdYYW8qP/vlcZ/HNQ1FbnNKpj638OKprvLV/ctPvZ6jb+CPh34Ww/ifX4765XrCZNoz/wBc0yx/E12vgnXNP1LEPhXw+1tpcbbXu3iWCIkdkUfM5/LHc15n4A+G6LZf8JF40kXTtNQeYLeVtjSD1kPVQfT7x9q6uw8X3PifX7bw34Lh+waXAQ094I9pWFT0Rf4Aeg7nParg7NHzWOp+35oqo6jjvJu0I+iW79PxPXqKKK+vPjT50/bOVHvfBCSSpCjT3YaR1ZlQbYskheSB6Dn0r2jwf4Y0DSfDNlYWWm2wt1hQgNGW/i8wcyZbAclgG5FeKftrEibwYwJBEt4QfT5Yq898O/GXxxoWhrpNpqEUkcaKIpJ08yRT5pdmLNksWBK89B0weayxleNKVNyX2f8A26R9dlWT4rM8r5cPNLlqO6bsvhjr8v8AhvOP466TaeFvirOPDlw1hNbMlzC0BlEtvMRuLFn6kk5+XK4OPWvevgH8XbfxzZjRdbMVp4mto8yRj5UvEH/LWP8A9mXt1HHT5P1TULvU76W9vbiSeaRixLyFsZJOBkkgDPA7VXgmuLW8gvrG6ktL22kEtvcRNteJx0INceDzBRk6VVe43p/d/wCB3XzWu/1ec8KrGYSEoSvXhFJv+ey6+fZ/J91+iVFeTfAP4uW3jmzGi60YrTxNbR5kjXhLtB/y1j/9mXt16dPWa9SpTcHZ/wDD+aPyicJU5OE1ZrRoKKKKgkKwvHuo63pPhO+1Dw7pQ1TU4lBhtjk7/mAJwME4GTgcnFbtFAGX4TvNT1Dw3p97rWnjTtRmgV7i2DZ8pyOR/wDW7dK4j45aDrR0SXxP4Nt7JPEFmg8yY2UctzJbrklY2YHawyWGOTyOuK9LorOrTVSLizfDV3QqKole3R7PyZ+feq67rGuzifWdWvdRkPQ3MzOB9ATgfgKSBuMV7v8AtBfBuRZ7jxd4RtC6uTJqGnxLyD1MsYHX1ZR9R3FeSeAfCOq+K7iQ2nlWun2w3XmoXB2wWy+rN3P+yOfp1r5rEUJ0p8sj9TweZYWvhvbQajFbrt5f5dyPQtPvtW1GHT9NtZbu6mOI4oxkn39gO5PAr2TTNK8LfCyCO/8AEckWseKCoeCxiIK257HngH/bP/AR3rmLrxxong7TpdC+HEZeeRdl3rs6DzZj/wBMgfur6dvQE81wDXM1xO888sk00jbnkdizMT3JPJNc+kTOdOtj/jvCn2+1L17Ly372Oz8T+Ltf8Z6pH9tkZw0gW2soM7FYnAAH8TH1PP0r1m1ktPhd4UstPHlTeIdUlTzB12ksASf9lAcD1OfeuN+Eml2Ph3Qp/iN4jXEEAKaZCfvTSHI3KPUnKr/wI9q5G+1++8ReMItW1Bw0011FhR92Nd42ovsB/j3px0d3ucdWhDFy+r01alT3t1l2+XXzPsMUUCivsD81Oa8a+DfCHjGSzt/FGlWupPbb3tkldgV3Y3EBSM9B+Vc//wAKP+FP/QmWH/fcn/xVeffH7StW1D4zeHpLDzGZbDy7NYoSJknDuxZZARgbSCQOfkJ6Ka9U+GeoeIzbT6N4vBGrwEzRv8n723ZiEOV43AqQe54Pet44itCNozaXqxWTMz/hR3wp/wChMsP++5f/AIqj/hR3wp/6Eyw/77l/+Kr0Win9cxH87+9hyrscFpnwd+Gumajb6jp/hW2tbu2kEsM0U0qsjDoQd9d7RRWdSrOo7zbfqCSWxx/g/XfF2o+MNf07W/DY07SrOQLp92Cf9IG4jucNkYbIxjODzXYUUVmMKKKKACqup6jY6bB519dRwIeF3Hlj6AdSfYVaPIxXlPxb8H3Np4G1x/CtneXWsakfJF492zzWMEu2OTYXJJiVCzeWPwGQMAHfeEPEeneKfD9prul+d9hvQz2rzR+W0sYJAcKeQrYyM4OCDgZrivjJ8MZvF+ixwaHqf9mPAzSiyAC2lw5OSzqo4fP8XP071zWtanp2p+ItO0PSLu7tPAvgJIpNU1HT3b5rhYtsNsrx/NsRDvlK56qpwM11Hhf4g30N3pGjeI9F1OK+1i8vl01DCPtBtIWGyeeMf6sFWGT644G7Azq0o1Y8skdGGxNTDVFUpuzR8s+JPDuu+F9RNhr2mz2M2fkLjKSe6OOGH0Nbvwv8Lt4q8QeRcSfZ9Ls0+0ajck7VihHUZ7E4IH4ntX2JqNlpOuWc1hf21pqFvuKSwyqsihsdCD0PP1ridf8AhPpE3hG68OeGrqTw/b3dx59z5SeaJsDhG3HOwYHAPavHrZXJO8HdH19PipVaXJNcknpdapd3bf0Wp4H8T/Gi+J9WittNT7NoWnL5On26jA2gY3kepA49Bj3qb4MaZ/bXxF0qB13Q28hupeONsfI/8e2itrVfgF4ztGJsLvS9RTtiVomP4MMfrXT/AAp8DeL/AAfp+vanc6Qf7WlSK1so45o3+UuC75BwAODz/dri+q1lP3os9GtmGCp4F08NUV7WWuuul9fW7Z70KKBRX1J+bnkfx/8AEdlo/iLwRpcrWtte6lfTtZX93IqQWUkCCQSOzY4LbYyAQSkkgHOAeE1749XuteNvCFh8NfC39qa7qKS2959pVzaw2/niMyLLGPniDxORKPl2g8ZOB7r498D+E/HelxaZ4t0O11a1il82NJsgo+MZVlII444PNXNP03QPC+kKmn2FpptnaWyxKsEIXbEgO1flGSBk4HPU+tMDVTdsG/G7HOOmazdQ1y0s9TtdOMdzcXFw+GFvCZBAuCQ8pHCKSMAnqT6Akc14r+IdjoekaL4h+w3l74d1Hcbi+tomZ7SEruS4aMDcYsdSBlQQcYBrhdUkTwlrhlTxBc3Hw68bTBn1GK4M8ljeSKFAExJIhnAAD8lGGBt3AhAe5UVj+F7i+linjmsZreyhZY7GW4lLTTxhRlnU8qd2cZOSMEgGtigAooooAKKKKACiiigDk/FvgHRvEWmX2mST3+nWWpMTqMGnzCBbwEAMHwCfmAAYrgkcE1haNpkeifFPxH4g1tJEBs7XT9CCxs6pZogZ0TAOXaYtlepCp1Fek0UAcnZ2dnoOk654t1aIW17dRSXl/MMb4okj+WPd/sIgHpu3HvXI+FPGXijSfAvgbW/FssV7J4kure1nQQiKS3e63GAjbw2PkVwRnksOmD3fxB8MQ+MfCGoeGrnULyxtr+EwzSWu3eyHqvzA8HocYOM81ia14MvNS1jR9U1S7jvbPw+/2nTdJtIfIje5VCqSSMztnaCdqjABOTnjAAzTfiZZS+Btb8Yajpd1Z6Zo9zcwTMjrKZBbyNHJIgGCVypx/EfTPFdLN4j0y3ttJmvZHs21adbe0inXa7ysrOFI7HajH8K8X1HwPr9h+zraeFJtK1SXW7y5jTUo7WdpYgJLwS3EhCttK7GfoMn0zW98WbfV/FPh3XdS0izlhuPD0kFzoqT2cyyy3ELLNviGBkSECEcHo3Y0Ad7feM9Nt/EV14ejtNSu9UtbMX0lvBakkwFiodScK2WUjAJOR0rN0v4k6Rq2veHNP0q2uLm18Q2U17ZXxISJkh2+YpU/OHBcfKVHRueK5K4ll1r4uWOvxQeItOsL7wg9tczW1nIsttP9oSRYWOwlZMNJxjOVqtoPhrxlBp/w0vZNCQXmgajdpNDCIoPL02SOWJC67tolK+SzKvfd0xQB7bXl0dxJ4O+Ob2+oX08mkeL7NfsMt1Ozi3vrfO6BWY/Kskbb1XpuRsCu91fRLbVb7Tru5udQQ2EnmxxQXkkMcj8EGRUIEgGOA2RyeDVrU9O0/U7b7NqVjbXsG4P5dxEsi7h0OGBGRQBxN1YzzLZ6fo9mL6wttbk3eXP5Ua2zwsZF3jqFklxtHULt7HGl4Q+Hnh3wveX02lwyx29zd/a4rESt9ktJMYJhhztQnqSB1JxiurhiigiWKGNI40GFVFACj0AHSn0AFFFFABRRRQB//9k=" alt="NRNC logo"><span>न्यू रिभाइभल<br>नेपाली मण्डली</span></a>
   <nav class="top" id="topnav"></nav>
   <a class="btn" href="#start">पहिलो पटक आउँदै?</a>
   <button id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel">मेनु</button>
@@ -250,12 +251,12 @@ footer form{max-width:440px}
 <section class="view" id="v-home">
  <div class="glow"><div class="hero">
   <div>
-   <h1>न्यू रिभाइभल नेपाली चर्च</h1>
+   <h1>न्यू रिभाइभल नेपाली मण्डली</h1>
    <p class="lead"><b id="hello">जयमसीह!</b> अबुधाबीको मुशाफामा हामी नेपाली भाषामा आराधना गर्छौँ। तपाईंलाई पनि स्वागत छ।</p>
    <div class="btns"><a class="btn" href="#start">पहिलो पटक आउँदै हुनुहुन्छ?</a><a class="btn o" href="#prayer">प्रार्थनाको विषय पठाउनुहोस्</a></div>
   </div>
-  <div class="art"><img class="photo" data-p="hero" alt="आराधनामा हात उठाएका मानिसहरू">
-   <div class="float" id="nextBox"><p class="soft">अर्को आराधना</p><p class="big" id="nextV">शनिबार, साँझ ५:३०</p><span class="live" id="nextLive" hidden>अहिले चलिरहेको छ</span><p class="soft" id="leftIn"></p><button type="button" id="addCal">मोबाइलको क्यालेन्डरमा राख्नुहोस्</button></div>
+  <div class="art"><img class="photo" data-p="hero" alt="आराधना संगतिमा हात उठाएका मानिसहरू">
+   <div class="float" id="nextBox"><p class="soft">अर्को आराधना संगति</p><p class="big" id="nextV">शनिबार, साँझ ५:३०</p><span class="live" id="nextLive" hidden>अहिले चलिरहेको छ</span><p class="soft" id="leftIn"></p><button type="button" id="addCal">मोबाइलको क्यालेन्डरमा राख्नुहोस्</button></div>
   </div>
  </div></div>
 
@@ -264,21 +265,21 @@ footer form{max-width:440px}
   <blockquote class="verse"><p>“जागा रहो, प्रार्थना गर, र परीक्षामा नपर। आत्‍मा त साँच्‍चै तयार छ, तर शरीर दुर्बल छ।”</p><cite>मत्ती २६:४१ (NNRV)</cite></blockquote>
  </div></div>
 
- <div class="sec"><div class="head"><h2>आराधनाको समय</h2></div><ul class="svc" id="homeTimes"></ul></div>
+ <div class="sec"><div class="head"><h2>आराधना संगतिको समय</h2></div><ul class="svc" id="homeTimes"></ul></div>
 
  <div class="sec" style="padding-top:0"><div class="bento">
   <a class="tile wide" href="#start"><img data-p="hands" alt=""><h3>पहिलो पटक आउँदै हुनुहुन्छ?</h3><p>आउनु अघि यी चार कुरा हेर्नुहोस्।</p></a>
   <a class="tile wide bring" href="#guest"><img data-p="bible" alt=""><h3>परिचय पठाउनुहोस्</h3><p>कसैलाई साथमा ल्याउँदै हुनुहुन्छ भने।</p></a>
   <a class="tile" href="#prayer"><img data-p="pray" alt=""><h3>प्रार्थना अनुरोध</h3><p>हामी तपाईंको लागि प्रार्थना गरौँ।</p></a>
   <a class="tile" href="#serve"><img data-p="music" alt=""><h3>सेवामा जोडिनुहोस्</h3><p>आराधना, अशर र जवान सेवा।</p></a>
-  <a class="tile" href="#events"><img data-p="youth" alt=""><h3>कार्यक्रम</h3><p>आराधना, संगति र प्रार्थना।</p></a>
+  <a class="tile" href="#events"><img data-p="youth" alt=""><h3>कार्यक्रम</h3><p>आराधना संगति र प्रार्थना।</p></a>
  </div></div>
 
  <div class="sec glow"><div class="head"><h2>संगति र प्रार्थना</h2></div><ul class="tiles" id="fellowCards"></ul></div>
 
  <div class="sec"><div class="split">
-  <div class="card"><h2>चर्च कहाँ छ?</h2><address><b>Brethren Church Center</b><br>वर्कर भिलेज (Worker Village) को अगाडि<br>अल अहलिया अस्पताल (Al Ahalia Hospital) को पछाडि<br>मुशाफा, अबुधाबी</address>
-   <p class="soft">अबुधाबी सिटी, खलिफा सिटी, आइक्याड (ICAD), शाबिया / MBZ, चाइना क्याम्प, अल राइस क्याम्प, सलाम सिटी, बनियास, शखबूत र रियाद सिटीबाट चर्चको गाडीको व्यवस्था छ। <a href="#start">गाडीको समय हेर्नुहोस्</a></p>
+  <div class="card"><h2>मण्डली कहाँ छ?</h2><address><b>न्यू रिभाइभल नेपाली मण्डली</b><br><b>Brethren Church Center</b><br>अल अहलिया अस्पताल (Al Ahalia Hospital) नजिक<br>वर्कर भिलेज (Worker Village), मुशाफा, अबुधाबी</address>
+   <p class="soft">अबुधाबी सिटी, खलिफा सिटी, आइक्याड (ICAD), शाबिया / MBZ, चाइना क्याम्प, अल राइस क्याम्प, सलाम सिटी, बनियास, शखबूत र रियाद सिटीबाट मण्डलीको गाडीको व्यवस्था छ। <a href="#start">मार्ग र सम्पर्क हेर्नुहोस्</a></p>
    <div class="btns"><a class="btn" href="https://maps.app.goo.gl/6E2z7W5yoVV7CEKm6" target="_blank" rel="noopener">नक्सा हेर्नुहोस्</a><button type="button" class="btn o wa">WhatsApp मा सोध्नुहोस्</button><button type="button" class="btn o" id="invite">साथीलाई निम्तो पठाउनुहोस्</button></div>
   </div>
   <div class="card"><h2>सूचना</h2><ul class="plain" id="homeNotices"></ul><p class="after"><a href="#notices">सबै सूचना हेर्नुहोस्</a></p></div>
@@ -299,18 +300,18 @@ footer form{max-width:440px}
   <a href="#guest" data-s="guest">परिचय पठाउनुहोस्</a>
  </nav>
  <div id="p-start">
-  <div class="page-head"><h1>पहिलो पटक आउँदै हुनुहुन्छ?</h1><p class="lead">तपाईंलाई स्वागत छ। आउनु अघि यी चार कुरा हेर्नुहोस्।</p></div>
+  <div class="page-head"><h1>कहाँ र कहिले आउने</h1><p class="lead">तपाईंलाई स्वागत छ। आउनु अघि यी चार कुरा हेर्नुहोस्।</p></div>
   <div class="sec body"><div class="wrap narrow">
   <img class="pagephoto" data-p="bible" alt="खुला बाइबल">
   <ol class="steps">
-   <li><h2>कहिले आउने?</h2><p>शनिबार साँझ ५:३०, आइतबार दिउँसो ३:०० वा सोमबार साँझ ५:३०। आराधना करिब २ घण्टा चल्छ।</p></li>
-   <li><h2>कसरी आउने?</h2><address class="addr"><b>न्यू रिभाइभल नेपाली चर्च</b><br><b>Brethren Church Center</b><br>वर्कर भिलेज (Worker Village) को अगाडि<br>अल अहलिया अस्पताल (Al Ahalia Hospital) को पछाडि<br>मुशाफा, अबुधाबी</address>
-    <p>आफैँ आउनुहोस् वा चर्चको गाडी चढ्नुहोस्।</p>
+   <li><h2>कहिले आउने?</h2><ul class="plain when"><li><b>शनिबार</b><span>साँझ ५:३० – ७:३०</span></li><li><b>आइतबार</b><span>दिउँसो ३:०० – ५:००</span></li><li><b>सोमबार</b><span>साँझ ५:३० – ७:३०</span></li></ul></li>
+   <li><h2>कसरी आउने?</h2><address class="addr"><b>न्यू रिभाइभल नेपाली मण्डली</b><br><b>Brethren Church Center</b><br>अल अहलिया अस्पताल (Al Ahalia Hospital) नजिक<br>वर्कर भिलेज (Worker Village), मुशाफा, अबुधाबी</address>
+    <p>मण्डलीले आउन-जानको लागि निम्न स्थानहरूबाट विना शुल्क यातायात उपलब्ध गराएको छ।</p>
     <ul class="plain" id="transport"></ul>
     <div class="btns"><a class="btn o" href="https://maps.app.goo.gl/6E2z7W5yoVV7CEKm6" target="_blank" rel="noopener">नक्सा हेर्नुहोस्</a></div></li>
-   <li><h2>आराधनामा के हुन्छ?</h2><p>ढोकामा अशरले तपाईंलाई स्वागत गरेर बस्ने ठाउँ देखाउनुहुन्छ। आराधनामा गीत, प्रार्थना, परमेश्वरको वचन र सूचना हुन्छ।</p>
-    <p>बीचमा नयाँ आउनुभएकाहरूलाई स्वागत गरिन्छ। तपाईंको नाम बोलाउँदा उभिएर, दुवै हात जोडेर <b>जयमसीह</b> भन्नुहोस्। परिचय नपठाउनुभएको भए माइकमा आफैँ छोटो परिचय दिन सक्नुहुन्छ।</p></li>
-   <li><h2>त्यसपछि?</h2><p>जवान, दिदीबहिनी वा बाल संगतिमा जोडिनुहोस्। सेवा गर्न चाहनुहुन्छ भने <a href="#serve">सेवामा जोडिनुहोस्</a>। केही सोध्नु परे <a href="#contact">हामीलाई सम्पर्क गर्नुहोस्</a>।</p>
+   <li><h2>आराधना संगतिमा के हुन्छ?</h2><p>मण्डलीका स्वयम्-सेवकहरू (Ushers) ले तपाईंलाई स्वागत गरेर बस्ने ठाउँ देखाउनुहुनेछ। आराधना संगतिमा गीत, प्रशंसा र आराधना, परमेश्वरको वचन, भेटी संकलन (ऐच्छिक), सूचना र प्रार्थना हुनेछ।</p>
+    <p>बीचमा नयाँ आउनुभएकाहरूलाई स्वागत गरिनेछ।<br>कृपया यही पेजको <a href="#guest">“परिचय पठाउनुहोस्”</a> खण्डमा गई आफ्नो परिचय पठाउनुहोस्।</p></li>
+   <li><h2>त्यसपछि?</h2><p>मण्डलीको नियमित हुने जवान, दिदीबहिनी वा बाल संगतिमा जोडिन सक्नुहुनेछ। केही सोध्नु परे <a href="#contact">हामीलाई सम्पर्क गर्नुहोस्</a>।</p>
     <div class="btns"><button type="button" class="btn o wa">WhatsApp मा सोध्नुहोस्</button></div></li>
   </ol>
   </div></div>
@@ -318,7 +319,7 @@ footer form{max-width:440px}
 
  <!-- GUEST INTRO -->
  <div id="p-guest" hidden>
-  <div class="page-head"><h1>परिचय पठाउनुहोस्</h1><p class="lead">आराधना अघि छोटो परिचय पठाउनुहोस्। मञ्चबाट पढेर स्वागत गरिनेछ।</p></div>
+  <div class="page-head"><h1>परिचय पठाउनुहोस्</h1><p class="lead">आराधना संगति अघि छोटो परिचय पठाउनुहोस्। मञ्चबाट पढेर स्वागत गरिनेछ।</p></div>
   <div class="sec body"><div class="wrap form-wrap"><div class="card"><form id="guestForm" novalidate>
     <fieldset><legend>कसको परिचय?</legend>
      <label class="chk"><input type="radio" name="g_who" id="g_self" value="self" checked> मेरो आफ्नै</label>
@@ -355,18 +356,18 @@ footer form{max-width:440px}
 
 <!-- EVENTS -->
 <section class="view" id="v-events">
- <div class="page-head"><h1>कार्यक्रम</h1><p class="lead">आराधना, संगति, सारारात प्रार्थना र विशेष कार्यक्रम।</p></div>
+ <div class="page-head"><h1>कार्यक्रम</h1><p class="lead">आराधना संगति, सारारात प्रार्थना र विशेष कार्यक्रम।</p></div>
  <div class="sec body"><div class="wrap narrow">
   <div class="cal-card card">
    <div class="seg" role="group" aria-label="हेर्ने तरिका"><button type="button" data-view="month">महिना</button><button type="button" data-view="week">हप्ता</button><button type="button" data-view="list">सूची</button></div>
    <div class="calbar"><h2 id="calTitle" aria-live="polite"></h2><button type="button" id="calToday">आज</button><button type="button" id="calPrev" aria-label="अघिल्लो">‹</button><button type="button" id="calNext" aria-label="अर्को">›</button></div>
    <div id="cal"></div>
-   <ul class="legend"><li><i class="k-s"></i>आराधना</li><li><i class="k-f"></i>संगति</li><li><i class="k-p"></i>सारारात प्रार्थना</li></ul>
+   <ul class="legend"><li><i class="k-s"></i>आराधना संगति</li><li><i class="k-f"></i>संगति</li><li><i class="k-p"></i>सारारात प्रार्थना</li></ul>
   </div>
   <div class="special">
    <h2>विशेष कार्यक्रम</h2>
-   <div class="row"><h3>विशेष आराधना कार्यक्रम</h3><p class="soft">जनवरी १, बिहान १०:००</p><p>सबै मण्डली सँगै भेला भएर आराधना गर्नेछौँ।</p></div>
-   <div class="row"><h3>जवान शिविर वा भेला</h3><p class="soft">फेब्रुअरी १४, मुख्य चर्च</p><p>दर्ताको लागि जवान संगतिका अगुवालाई सम्पर्क गर्नुहोस्।</p></div>
+   <div class="row"><h3>विशेष आराधना संगति</h3><p class="soft">जनवरी १, बिहान १०:००</p><p>सबै मण्डली सँगै भेला भएर आराधना संगति गर्नेछौँ।</p></div>
+   <div class="row"><h3>जवान शिविर वा भेला</h3><p class="soft">फेब्रुअरी १४, मुख्य मण्डली</p><p>दर्ताको लागि जवान संगतिका अगुवालाई सम्पर्क गर्नुहोस्।</p></div>
   </div>
  </div></div>
 </section>
@@ -377,7 +378,7 @@ footer form{max-width:440px}
  <div class="sec body"><div class="wrap narrow">
   <ul class="teams">
    <li class="card"><img data-p="music" alt=""><h2>प्रशंसा र आराधना टोली</h2><p>गीत र बाजाद्वारा मण्डलीलाई आराधनामा अगुवाइ गर्ने टोली।</p></li>
-   <li class="card"><img data-p="hands" alt=""><h2>अशर टोली</h2><p>सन् २००० देखि सेवा गर्दै आएको टोली। आउनेहरूलाई स्वागत गर्ने, बस्न सहयोग गर्ने, आराधना र खानाको व्यवस्था मिलाउने, गाडीको व्यवस्था गर्ने र आपतकालमा सहयोग गर्ने।</p><p><b>अगुवाहरू:</b> पास्टर रत्न महतारा, डिकन चन्द्र गिरी, डिकन करण पुन, डिकन तेन्जेङ शेर्पा</p></li>
+   <li class="card"><img data-p="hands" alt=""><h2>अशर टोली</h2><p>सन् २००० देखि सेवा गर्दै आएको टोली। आउनेहरूलाई स्वागत गर्ने, बस्न सहयोग गर्ने, आराधना संगति र खानाको व्यवस्था मिलाउने, गाडीको व्यवस्था गर्ने र आपतकालमा सहयोग गर्ने।</p><p><b>अगुवाहरू:</b> पास्टर रत्न महतारा, डिकन चन्द्र गिरी, डिकन करण पुन, डिकन तेन्जेङ शेर्पा</p></li>
   </ul>
   <div class="yim">
    <img data-p="youth" alt="">
@@ -435,8 +436,8 @@ footer form{max-width:440px}
  <div class="page-head"><h1>सम्पर्क</h1></div>
  <div class="sec body"><div class="wrap split">
   <div class="card">
-   <h2>चर्चको ठेगाना</h2>
-   <address><b>Brethren Church Center</b><br>वर्कर भिलेज (Worker Village) को अगाडि<br>अल अहलिया अस्पताल (Al Ahalia Hospital) को पछाडि<br>मुशाफा, अबुधाबी</address>
+   <h2>मण्डलीको ठेगाना</h2>
+   <address><b>न्यू रिभाइभल नेपाली मण्डली</b><br><b>Brethren Church Center</b><br>अल अहलिया अस्पताल (Al Ahalia Hospital) नजिक<br>वर्कर भिलेज (Worker Village), मुशाफा, अबुधाबी</address>
    <ul class="plain">
     <li><span>फोन / WhatsApp</span><span>०५० ००० ००००</span></li>
     <li><span>इमेल</span><span><a href="mailto:nrncministry@gmail.com">nrncministry@gmail.com</a></span></li>
@@ -472,8 +473,8 @@ footer form{max-width:440px}
   </div>
   <div class="about-foot">
    <h2>NRNC</h2>
-   <p>न्यू रिभाइभल नेपाली चर्च</p>
-   <p class="soft">Brethren Church Center, वर्कर भिलेजको अगाडि, अल अहलिया अस्पतालको पछाडि, मुशाफा, अबुधाबी</p>
+   <p>न्यू रिभाइभल नेपाली मण्डली</p>
+   <p class="soft">Brethren Church Center, अल अहलिया अस्पताल (Al Ahalia Hospital) नजिक, वर्कर भिलेज (Worker Village), मुशाफा, अबुधाबी</p>
    <p><a href="mailto:nrncministry@gmail.com">nrncministry@gmail.com</a><br><span class="social"><a href="https://facebook.com/nrncministry" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.300 0-3.9 1.4-3.9 4v2.200H7.900v3h2.600V21z"/></svg></a><a href="https://www.tiktok.com/@nrncministry" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.2 3h2.700c.2 2 1.600 3.600 3.600 3.900v2.800c-1.3 0-2.6-.4-3.600-1.100v6.2a5.800 5.800 0 1 1-5.800-5.800c.3 0 .6 0 .9.100v2.900a2.900 2.900 0 1 0 2.200 2.800z"/></svg></a><a href="https://www.youtube.com/nrncministry" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M5.500 5.500h13A3.500 3.500 0 0 1 22 9v6a3.500 3.500 0 0 1-3.500 3.500h-13A3.500 3.500 0 0 1 2 15V9a3.500 3.500 0 0 1 3.500-3.500zM10 9v6l5.200-3z"/></svg></a></span></p>
    <div class="fl" id="footLinks"></div>
    <p class="soft">© NRNC</p>
@@ -497,9 +498,9 @@ const clock = (h, m) => nd((h % 12 || 12) + ':' + String(m).padStart(2, '0'));
 const tm = (s, e) => part(s[0]) + ' ' + clock(...s) + ' – ' + clock(...e);
 
 const services = [
- {d:6, s:[17,30], e:[19,30], n:'शनिबार आराधना'},
- {d:0, s:[15,0], e:[17,0], n:'आइतबार आराधना'},
- {d:1, s:[17,30], e:[19,30], n:'सोमबार आराधना'}
+ {d:6, s:[17,30], e:[19,30], n:'शनिबार आराधना संगति'},
+ {d:0, s:[15,0], e:[17,0], n:'आइतबार आराधना संगति'},
+ {d:1, s:[17,30], e:[19,30], n:'सोमबार आराधना संगति'}
 ];
 /* views and menu */
 const views = [
@@ -578,12 +579,12 @@ $('homeTimes').innerHTML = services.map(x => {
 showNext();
 
 const areas = ['अबुधाबी सिटी','खलिफा सिटी','आइक्याड (ICAD), मुशाफा','शाबिया / MBZ सिटी','चाइना क्याम्प र अल राइस क्याम्प','सलाम सिटी','बनियास / शखबूत / रियाद सिटी'];
-$('transport').innerHTML = areas.map(a => `<li><b>${a}</b><span class="ph">४५ मिनेट अघि</span></li>`).join('');
+$('transport').innerHTML = areas.map(a => `<li><b>${a}</b><span>मार्ग: पछि थपिनेछ</span><span>सम्पर्क व्यक्ति: पछि थपिनेछ</span></li>`).join('');
 
 const fellows = [
  ['जवान संगति','महिनाको चौथो शनिबार','दिउँसो ३:०० – ५:००'],
  ['दिदीबहिनी संगति','महिनाको तेस्रो शनिबार','दिउँसो ३:०० – ५:००'],
- ['बाल संगति','हरेक शनिबार','मुख्य आराधनाकै समयमा'],
+ ['बाल संगति','हरेक शनिबार','मुख्य आराधना संगतिकै समयमा'],
  ['दाजु-भाइहरूको सारारात प्रार्थना','महिनाको पहिलो शुक्रबार','राति १०:०० बजेदेखि'],
  ['दिदी-बहिनीहरूको सारारात प्रार्थना','महिनाको तेस्रो शुक्रबार','राति १०:०० बजेदेखि']
 ];
@@ -591,7 +592,7 @@ $('fellowCards').innerHTML = fellows.map(([n,w,t]) => `<li><h3>${n}</h3><span cl
 
 const notices = [
  ['गाडीको समय फेरिएको छ','डिसेम्बर २०','आउनु अघि नयाँ समय हेर्नुहोस्।'],
- ['नयाँ वर्षको आराधनाको समय','डिसेम्बर २२','विशेष आराधनामा सबैलाई स्वागत छ।'],
+ ['नयाँ वर्षको आराधना संगतिको समय','डिसेम्बर २२','विशेष आराधना संगतिमा सबैलाई स्वागत छ।'],
  ['संगतिको भेला','डिसेम्बर २३','सबै सदस्यलाई सहभागी हुन अनुरोध छ।']
 ];
 $('noticeList').innerHTML = notices.map(([t,d,b]) => `<div class="row"><h3>${t}</h3><p class="small">${d}</p><p>${b}</p></div>`).join('');
@@ -601,9 +602,9 @@ $('homeNotices').innerHTML = notices.slice(0,2).map(([t]) => `<li><span>${t}</sp
 function itemsFor(dt) {
  const wd = dt.getUTCDay(), nth = Math.ceil(dt.getUTCDate() / 7), r = [];
  const add = (c, n, at, time) => r.push({c, n, at, time});
- for (const s of services) if (s.d === wd) add('s', 'आराधना', s.s[0] * 60 + s.s[1], tm(s.s, s.e));
+ for (const s of services) if (s.d === wd) add('s', 'आराधना संगति', s.s[0] * 60 + s.s[1], tm(s.s, s.e));
  if (wd === 6) {
-  add('f', 'बाल संगति', 1051, tm([17,30], [19,30]) + ' (आराधनाकै समयमा)');
+  add('f', 'बाल संगति', 1051, tm([17,30], [19,30]) + ' (आराधना संगतिकै समयमा)');
   if (nth === 3) add('f', 'दिदीबहिनी संगति', 900, tm([15,0], [17,0]));
   if (nth === 4) add('f', 'जवान संगति', 900, tm([15,0], [17,0]));
  }
@@ -689,11 +690,11 @@ whoIsIt();
 /* WhatsApp: put the church number here, digits only with country code (9715XXXXXXXX) */
 const WHATSAPP = '';
 document.querySelectorAll('.wa').forEach(b => b.addEventListener('click', () => {
- if (WHATSAPP) { window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('जयमसीह, मलाई चर्चको बारेमा सोध्नु थियो।'), '_blank', 'noopener'); return; }
+ if (WHATSAPP) { window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('जयमसीह, मलाई मण्डलीको बारेमा सोध्नु थियो।'), '_blank', 'noopener'); return; }
  if (b.nextElementSibling?.classList.contains('wa-note')) return;
  const n = document.createElement('span');
  n.className = 'ph wa-note'; n.setAttribute('role', 'status'); n.style.cssText = 'display:block;width:fit-content;margin-top:8px';
- n.textContent = 'चर्चको WhatsApp नम्बर अझै थपिएको छैन।';
+ n.textContent = 'मण्डलीको WhatsApp नम्बर अझै थपिएको छैन।';
  b.after(n);
 }));
 
@@ -728,7 +729,7 @@ function wire(formId, okId, need, msg) {
   f.reset();
  });
 }
-wire('guestForm', 'guestOk', ['g_name','g_by','g_ok'], 'धन्यवाद! परिचय सेवा अघि मञ्चबाट पढिनेछ।');
+wire('guestForm', 'guestOk', ['g_name','g_by','g_ok'], 'धन्यवाद! परिचय आराधना संगति अघि मञ्चबाट पढिनेछ।');
 wire('prayerForm', 'prayerOk', ['p_name','p_text'], 'धन्यवाद! हामी तपाईंका लागि प्रार्थना गर्नेछौँ।');
 wire('contactForm', 'contactOk', ['c_name','c_reach','c_msg'], 'धन्यवाद! हामी चाँडै सम्पर्क गर्नेछौँ।');
 wire('serveForm', 'serveOk', ['s_name','s_phone','s_team','s_ok'], 'धन्यवाद! टोलीका अगुवाले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
@@ -756,16 +757,16 @@ route();
  };
  tick(); setInterval(tick, 60000);
 
- const place = 'Brethren Church Center, opposite Worker Village, behind Al Ahalia Hospital, Musaffah, Abu Dhabi';
+ const place = 'Brethren Church Center, near Al Ahalia Hospital, Worker Village, Musaffah, Abu Dhabi';
  $('addCal').addEventListener('click', () => {
   const n = next(), f = d => d.toISOString().replace(/[-:]|\.\d{3}/g, '');
-  const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NRNC//Website//NE','BEGIN:VEVENT','UID:' + f(n.from) + '@nrnc','DTSTAMP:' + f(new Date()),'DTSTART:' + f(n.from),'DTEND:' + f(n.to),'SUMMARY:NRNC आराधना','LOCATION:' + place.replace(/,/g, '\\,'),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NRNC//Website//NE','BEGIN:VEVENT','UID:' + f(n.from) + '@nrnc','DTSTAMP:' + f(new Date()),'DTSTART:' + f(n.from),'DTEND:' + f(n.to),'SUMMARY:NRNC आराधना संगति','LOCATION:' + place.replace(/,/g, '\\,'),'END:VEVENT','END:VCALENDAR'].join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([ics], {type:'text/calendar'})); a.download = 'nrnc.ics';
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
  });
 
- const invite = 'जयमसीह! हाम्रो चर्च NRNC मा आउनुहोस्।\nशनिबार साँझ ५:३०, आइतबार दिउँसो ३:००, सोमबार साँझ ५:३०\n' + place + '\nhttps://maps.app.goo.gl/6E2z7W5yoVV7CEKm6';
+ const invite = 'जयमसीह! हाम्रो मण्डली NRNC मा आउनुहोस्।\nशनिबार साँझ ५:३०, आइतबार दिउँसो ३:००, सोमबार साँझ ५:३०\n' + place + '\nhttps://maps.app.goo.gl/6E2z7W5yoVV7CEKm6';
  $('invite').addEventListener('click', () => {
   const wa = () => window.open('https://wa.me/?text=' + encodeURIComponent(invite), '_blank', 'noopener');
   if (navigator.share) navigator.share({text:invite}).catch(e => { if (e.name !== 'AbortError') wa(); });
