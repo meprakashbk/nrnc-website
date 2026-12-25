@@ -342,17 +342,11 @@ footer form{max-width:440px}
 <section class="view" id="v-prayer">
  <div class="page-head"><h1>प्रार्थना अनुरोध</h1><p class="lead">हामी तपाईंको लागि के प्रार्थना गरौँ? पास्टर र प्रार्थना टोलीले प्रार्थना गर्नुहुनेछ।</p></div>
  <div class="sec body"><img class="pagephoto" data-p="pray" alt="खुला बाइबलमाथि प्रार्थनामा जोडिएका हात"><div class="wrap form-wrap"><div class="card"><form id="prayerForm" novalidate>
-   <label>प्रार्थनाको विषय *<textarea id="p_text" name="p_text" required></textarea></label>
-   <label>तपाईंको नाम (ऐच्छिक)<input id="p_name" name="p_name"></label>
-   <label class="chk"><input type="checkbox" id="p_anon" name="p_anon"> मेरो नाम नखुलाउनुहोस्</label>
-   <fieldset><legend>यो कसलाई भन्ने?</legend>
-    <label class="chk"><input type="radio" name="p_share" id="p_share1" value="team" checked> पास्टर र प्रार्थना टोलीलाई मात्र</label>
-    <label class="chk"><input type="radio" name="p_share" id="p_share2" value="church"> मण्डलीलाई पनि भन्न सकिन्छ</label>
-   </fieldset>
-   <details><summary>थप जानकारी दिनुहोस् (ऐच्छिक)</summary><div class="more">
-    <label>विषय कुन हो?<select id="p_type" name="p_type"><option>स्वास्थ्य</option><option>परिवार</option><option>काम वा भिसा</option><option>आत्मिक जीवन</option><option>धन्यवाद र गवाही</option><option>अन्य</option></select></label>
-    <label>फोन वा इमेल<span class="h">हामीले सम्पर्क गरेको चाहनुहुन्छ भने</span><input id="p_contact" name="p_contact"></label>
-   </div></details>
+   <label>तपाईंको नाम *<input id="p_name" name="p_name" autocomplete="name" required></label>
+   <label>कुन विषय हो?<select id="p_type" name="p_type"><option>स्वास्थ्य</option><option>परिवार</option><option>काम वा भिसा</option><option>आत्मिक जीवन</option><option>धन्यवाद र गवाही</option><option>अन्य</option></select></label>
+   <label>प्रार्थनाको विषय (संक्षेपमा) *<textarea id="p_text" name="p_text" required></textarea></label>
+   <label>फोन नम्बर<input id="p_phone" name="p_phone" type="tel" autocomplete="tel"></label>
+   <label>इमेल<input id="p_email" name="p_email" type="email" autocomplete="email"></label>
    <p class="small">तपाईंको अनुमति बिना मण्डलीमा भनिने छैन।</p>
    <button class="btn" type="submit">पठाउनुहोस्</button>
    <div class="ok" id="prayerOk" role="status"></div>
@@ -735,15 +729,13 @@ function wire(formId, okId, need, msg) {
  });
 }
 wire('guestForm', 'guestOk', ['g_name','g_by','g_ok'], 'धन्यवाद! परिचय सेवा अघि मञ्चबाट पढिनेछ।');
-wire('prayerForm', 'prayerOk', ['p_text'], 'धन्यवाद! हामी तपाईंका लागि प्रार्थना गर्नेछौँ।');
+wire('prayerForm', 'prayerOk', ['p_name','p_text'], 'धन्यवाद! हामी तपाईंका लागि प्रार्थना गर्नेछौँ।');
 wire('contactForm', 'contactOk', ['c_name','c_reach','c_msg'], 'धन्यवाद! हामी चाँडै सम्पर्क गर्नेछौँ।');
 wire('serveForm', 'serveOk', ['s_name','s_phone','s_team','s_ok'], 'धन्यवाद! टोलीका अगुवाले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
 const skill = () => { $('s_skillRow').hidden = $('s_team').value !== 'music'; };
 $('s_team').addEventListener('change', skill);
 $('serveForm').addEventListener('reset', () => setTimeout(skill));
 wire('newsForm', 'newsOk', ['n_reach'], 'धन्यवाद! तपाईंको नाम न्युजलेटरमा लेखियो।');
-$('p_anon').addEventListener('change', e => { $('p_name').disabled = e.target.checked; if (e.target.checked) $('p_name').value = ''; });
-$('prayerForm').addEventListener('reset', () => { $('p_name').disabled = false; });
 
 addEventListener('keydown', e => { if (e.key === 'Escape' && panel.classList.contains('open')) { menuBtn.click(); menuBtn.focus(); } });
 const icon = document.createElement('link');
