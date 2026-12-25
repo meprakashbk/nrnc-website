@@ -198,6 +198,15 @@ footer form{max-width:440px}
 .install .x{flex:none;width:44px;height:44px;border:0;background:none;color:var(--soft);font:24px/1 sans-serif;cursor:pointer}
 @media(min-width:901px){.install{left:auto;right:20px;bottom:20px;margin:0}}
 
+.teams{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.teams h2{font-size:22px}.teams p{margin:0}
+@media(max-width:700px){.teams{grid-template-columns:minmax(0,1fr)}}
+.yim{text-align:center;margin:clamp(48px,7vw,80px) 0}.yim p{margin-inline:auto}
+.groups{list-style:none;margin:24px 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.groups li{background:var(--mist);border-radius:18px;padding:18px 8px;font-weight:600}
+@media(max-width:520px){.groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card>h2{font-size:24px}
+
 /* one motion for the whole site: a gentle rise (sections do it in script as they scroll in) */
 @media(prefers-reduced-motion:no-preference){
  html{scroll-behavior:smooth}
@@ -238,6 +247,7 @@ footer form{max-width:440px}
    <div class="btns">
     <a class="btn" href="#start">पहिलो पटक आउँदै हुनुहुन्छ?</a>
     <a class="btn o" href="#prayer">प्रार्थनाको लागि लेख्नुहोस्</a>
+    <a class="btn o" href="#serve">सेवामा जोडिनुहोस्</a>
    </div>
    <p class="bring-line">कसैलाई साथमा ल्याउँदै हुनुहुन्छ? <a class="bring" href="#guest">उहाँको परिचय पठाउनुहोस्</a></p>
   </div>
@@ -291,7 +301,7 @@ footer form{max-width:440px}
     <div class="btns"><a class="btn o" href="https://maps.app.goo.gl/6E2z7W5yoVV7CEKm6" target="_blank" rel="noopener">नक्सा हेर्नुहोस्</a></div></li>
    <li><h2>आराधनामा के हुन्छ?</h2><p>ढोकामा अशरले तपाईंलाई स्वागत गरेर बस्ने ठाउँ देखाउनुहुन्छ। आराधनामा गीत, प्रार्थना, परमेश्वरको वचन र सूचना हुन्छ।</p>
     <p>बीचमा नयाँ आउनुभएकाहरूलाई स्वागत गरिन्छ। तपाईंको नाम बोलाउँदा उभिएर, दुवै हात जोडेर <b>जयमसीह</b> भन्नुहोस्। परिचय नपठाउनुभएको भए माइकमा आफैँ छोटो परिचय दिन सक्नुहुन्छ।</p></li>
-   <li><h2>त्यसपछि?</h2><p>जवान, दिदीबहिनी वा बाल संगतिमा जोडिनुहोस्। केही सोध्नु परे <a href="#contact">हामीलाई सम्पर्क गर्नुहोस्</a>।</p>
+   <li><h2>त्यसपछि?</h2><p>जवान, दिदीबहिनी वा बाल संगतिमा जोडिनुहोस्। सेवा गर्न चाहनुहुन्छ भने <a href="#serve">सेवामा जोडिनुहोस्</a>। केही सोध्नु परे <a href="#contact">हामीलाई सम्पर्क गर्नुहोस्</a>।</p>
     <div class="btns"><button type="button" class="btn o wa">WhatsApp मा सोध्नुहोस्</button></div></li>
   </ol>
   </div></div>
@@ -356,6 +366,35 @@ footer form{max-width:440px}
    <div class="row"><h3>जवान शिविर वा भेला</h3><p class="soft">फेब्रुअरी १४, मुख्य चर्च</p><p>दर्ताको लागि जवान संगतिका अगुवालाई सम्पर्क गर्नुहोस्।</p></div>
   </div>
  </div></div>
+</section>
+
+<!-- SERVE -->
+<section class="view" id="v-serve">
+ <div class="page-head"><h1>सेवामा जोडिनुहोस्</h1><p class="lead">तपाईंको वरदान र समय परमेश्वरको सेवामा लगाउनुहोस्। कुनै टोली वा Youth In Ministry मा जोडिन तलको फारम भर्नुहोस्।</p></div>
+ <div class="sec body"><div class="wrap narrow">
+  <ul class="teams">
+   <li class="card"><h2>प्रशंसा र आराधना टोली</h2><p>गीत र बाजाद्वारा मण्डलीलाई आराधनामा अगुवाइ गर्ने टोली।</p></li>
+   <li class="card"><h2>अशर टोली</h2><p>आउनेहरूलाई स्वागत गर्ने, बस्ने ठाउँ देखाउने र आराधनालाई व्यवस्थित राख्न सघाउने टोली।</p></li>
+  </ul>
+  <div class="yim">
+   <h2>Youth In Ministry</h2>
+   <p>जवान संगतिका लागि रहेको सेवा। जवानहरूलाई प्रेम र एकतामा सँगै राख्नु यसको एउटा मुख्य उद्देश्य हो। जवानहरू २५–३० जनाका ६ समूहमा छन्:</p>
+   <ul class="groups"><li>New Vision</li><li>Grace</li><li>Salvation</li><li>Revelation</li><li>Faith</li><li>Glory</li></ul>
+   <p class="soft">समूह आफैँ छान्नु पर्दैन। अगुवाहरूले तपाईंलाई एउटा समूहमा राख्नुहुनेछ।</p>
+  </div>
+ </div>
+ <div class="wrap form-wrap"><div class="card">
+  <h2>जोडिन चाहनुहुन्छ?</h2>
+  <form id="serveForm" novalidate>
+   <label>तपाईंको नाम *<input id="s_name" name="s_name" required></label>
+   <label>फोन / WhatsApp नम्बर *<input id="s_phone" name="s_phone" type="tel" inputmode="tel" required></label>
+   <label>कहाँ जोडिन चाहनुहुन्छ? *<select id="s_team" name="s_team" required><option value="">छान्नुहोस्</option><option value="music">प्रशंसा र आराधना टोली</option><option value="usher">अशर टोली</option><option value="youth">Youth In Ministry</option></select></label>
+   <label id="s_skillRow" hidden>के गाउनुहुन्छ वा बजाउनुहुन्छ?<input id="s_skill" name="s_skill" placeholder="जस्तै: गायन, गिटार, मादल"></label>
+   <label class="chk"><input type="checkbox" id="s_ok" name="s_ok"> <span>म १८ वर्ष पुगेको छु, वा अभिभावकको अनुमति लिएको छु। *</span></label>
+   <button class="btn" type="submit">पठाउनुहोस्</button>
+   <div class="ok" id="serveOk" role="status"></div>
+  </form>
+ </div></div></div>
 </section>
 
 <!-- NOTICES -->
@@ -435,7 +474,7 @@ const services = [
 ];
 /* views and menu */
 const views = [
- ['home','गृहपृष्ठ'],['start','पहिलो पटक'],['prayer','प्रार्थना'],['events','कार्यक्रम'],
+ ['home','गृहपृष्ठ'],['start','पहिलो पटक'],['prayer','प्रार्थना'],['events','कार्यक्रम'],['serve','सेवा'],
  ['notices','सूचना'],['contact','सम्पर्क']
 ];
 $('topnav').innerHTML = views.map(([k,l]) => `<a href="#${k}" data-v="${k}">${l}</a>`).join('');
@@ -639,7 +678,7 @@ function wire(formId, okId, need, msg) {
  f.addEventListener('submit', e => {
   e.preventDefault();
   need.forEach(id => clear($(id)));
-  const miss = need.filter(id => !$(id).closest('[hidden]') && !(id === 'g_ok' ? $(id).checked : $(id).value.trim()));
+  const miss = need.filter(id => !$(id).closest('[hidden]') && !($(id).type === 'checkbox' ? $(id).checked : $(id).value.trim()));
   if (miss.length) {
    miss.forEach(id => {
     const el = $(id), m = document.createElement('span');
@@ -660,6 +699,10 @@ function wire(formId, okId, need, msg) {
 wire('guestForm', 'guestOk', ['g_name','g_by','g_ok'], 'धन्यवाद! परिचय सेवा अघि मञ्चबाट पढिनेछ।');
 wire('prayerForm', 'prayerOk', ['p_text'], 'धन्यवाद! हामी तपाईंका लागि प्रार्थना गर्नेछौँ।');
 wire('contactForm', 'contactOk', ['c_name','c_reach','c_msg'], 'धन्यवाद! हामी चाँडै सम्पर्क गर्नेछौँ।');
+wire('serveForm', 'serveOk', ['s_name','s_phone','s_team','s_ok'], 'धन्यवाद! टोलीका अगुवाले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
+const skill = () => { $('s_skillRow').hidden = $('s_team').value !== 'music'; };
+$('s_team').addEventListener('change', skill);
+$('serveForm').addEventListener('reset', () => setTimeout(skill));
 wire('newsForm', 'newsOk', ['n_reach'], 'धन्यवाद! तपाईंको नाम न्युजलेटरमा लेखियो।');
 $('p_anon').addEventListener('change', e => { $('p_name').disabled = e.target.checked; if (e.target.checked) $('p_name').value = ''; });
 $('prayerForm').addEventListener('reset', () => { $('p_name').disabled = false; });
@@ -714,7 +757,7 @@ route();
     {delay:Math.min(n++, 5) * 80, duration:700, easing:'cubic-bezier(.16,1,.3,1)', fill:'backwards'});
   });
  });
- document.querySelectorAll('.hero, .intro h1, .themebox, .next-head, .svc li, .split > div, .wide-img, .sec-title, .tiles li, .page-head, .switch, .steps > li, .form-wrap > .card, .cal-card, .special > *, #noticeList .row, footer .split > div').forEach(el => io.observe(el));
+ document.querySelectorAll('.hero, .intro h1, .themebox, .next-head, .svc li, .split > div, .wide-img, .sec-title, .tiles li, .teams li, .yim, .page-head, .switch, .steps > li, .form-wrap > .card, .cal-card, .special > *, #noticeList .row, footer .split > div').forEach(el => io.observe(el));
 })();
 }
 </script>
