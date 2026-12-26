@@ -460,8 +460,8 @@ footer form{max-width:440px}
   <label>पहिलो नाम (First Name) *<input id="r_first" name="r_first" autocomplete="given-name" required></label>
   <label>थर (Last Name) *<input id="r_last" name="r_last" autocomplete="family-name" required></label>
   <label>लिङ्ग<select id="r_gender" name="r_gender" ><option value="">छान्नुहोस्</option><option>पुरुष</option><option>महिला</option></select></label>
-  <label>जन्म मिति<input id="r_dob" name="r_dob" type="date"></label>
-  <label>वैवाहिक स्थिति *<select id="r_marital" name="r_marital" required><option value="">छान्नुहोस्</option><option>अविवाहित</option><option>विवाहित</option><option>विधवा / विधुर</option><option>सम्बन्ध विच्छेद</option></select></label>
+  <label>जन्म मिति (DD-MM-YYYY)<input id="r_dob" name="r_dob" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-opt="1" autocomplete="off"></label>
+  <label>वैवाहिक स्थिति *<select id="r_marital" name="r_marital" required><option value="">छान्नुहोस्</option><option>विवाहित</option><option>अविवाहित</option></select></label>
   <label>फोन नम्बर *<input id="r_phone" name="r_phone" type="tel" autocomplete="tel" required></label>
   <label>इमेल<input id="r_email" name="r_email" type="email" autocomplete="email"></label>
   <label>Emirates ID नम्बर *<input id="r_eid" name="r_eid" inputmode="numeric" placeholder="784-XXXX-XXXXXXX-X" pattern="784-?[0-9]{4}-?[0-9]{7}-?[0-9]" required autocomplete="off"></label>
@@ -769,12 +769,12 @@ function wire(formId, okId, need, msg) {
  f.addEventListener('submit', e => {
   e.preventDefault();
   need.forEach(id => clear($(id)));
-  const miss = need.filter(id => !$(id).closest('[hidden]') && ($(id).pattern && $(id).value && !$(id).checkValidity() || !($(id).type === 'checkbox' ? $(id).checked : $(id).value.trim())));
+  const miss = need.filter(id => !$(id).closest('[hidden]') && !($(id).dataset.opt && !$(id).value.trim()) && ($(id).pattern && $(id).value && !$(id).checkValidity() || !($(id).type === 'checkbox' ? $(id).checked : $(id).value.trim())));
   if (miss.length) {
    miss.forEach(id => {
     const el = $(id), m = document.createElement('span');
     m.id = id + '_err'; m.className = 'ferr';
-    m.textContent = el.pattern && el.value ? 'सही नम्बर लेख्नुहोस्।' : el.type === 'checkbox' ? 'यहाँ ठीक चिह्न लगाउनुहोस्।' : 'यो ठाउँ भर्नुहोस्।';
+    m.textContent = el.pattern && el.value ? (el.dataset.opt ? 'मिति DD-MM-YYYY मा लेख्नुहोस्।' : 'सही नम्बर लेख्नुहोस्।') : el.type === 'checkbox' ? 'यहाँ ठीक चिह्न लगाउनुहोस्।' : 'यो ठाउँ भर्नुहोस्।';
     el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', m.id);
     (el.type === 'checkbox' ? el.closest('label') : el).after(m);
    });
@@ -790,7 +790,8 @@ function wire(formId, okId, need, msg) {
 wire('guestForm', 'guestOk', ['g_name','g_by','g_agree'], 'धन्यवाद! परिचय आराधना संगति अघि मञ्चबाट पढिनेछ।');
 wire('prayerForm', 'prayerOk', ['p_name','p_text','p_agree'], 'धन्यवाद! हामी तपाईंका लागि प्रार्थना गर्नेछौँ।');
 wire('contactForm', 'contactOk', ['c_name','c_reach','c_msg','c_agree'], 'धन्यवाद! हामी चाँडै सम्पर्क गर्नेछौँ।');
-wire('regForm', 'regOk', ['r_first','r_last','r_marital','r_phone','r_eid','r_agree'], 'धन्यवाद!');
+wire('regForm', 'regOk', ['r_first','r_last','r_dob','r_marital','r_phone','r_eid','r_agree'], 'धन्यवाद!');
+$('r_dob').addEventListener('input', e => { if (e.inputType && e.inputType.startsWith('delete')) return; const d = e.target.value.replace(/\D/g, '').slice(0, 8); e.target.value = [d.slice(0, 2), d.slice(2, 4), d.slice(4)].filter(Boolean).join('-'); });
 wire('serveForm', 'serveOk', ['s_name','s_phone','s_team','s_ok','s_agree'], 'धन्यवाद! टोलीका अगुवाले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
 const skill = () => { $('s_skillRow').hidden = $('s_team').value !== 'music'; };
 $('s_team').addEventListener('change', skill);
