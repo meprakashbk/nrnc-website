@@ -206,6 +206,7 @@ summary::before{content:"+";font-size:22px}details[open] summary::before{content
 .groups li{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:16px;padding:18px 8px;font-weight:700;color:var(--violet)}
 @media(max-width:520px){.groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+#regForm h2{margin:26px 0 4px;font-size:19px}#regForm h2:first-child{margin-top:0}
 #v-about h2.sub{margin-top:clamp(40px,6vw,64px)}.people li{text-align:center}.people span{display:block;font-weight:400;font-size:14px;color:var(--soft)}
 .people img{display:block;width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;border-radius:14px;margin-bottom:10px}
 .social{display:inline-flex;gap:10px;margin-top:6px}.social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--violet);transition:background-color .2s,color .2s}.social a:hover,.social a:focus-visible{background:var(--violet);color:#fff}.social svg{width:21px;height:21px}
@@ -215,6 +216,7 @@ summary::before{content:"+";font-size:22px}details[open] summary::before{content
 .timeline h3,.timeline p{margin:0}.timeline h3{padding-top:18px;color:var(--violet)}.timeline p{margin-top:6px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
 .when li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}#transport li{display:block}#transport li span{display:block;font-size:14px;color:var(--soft)}
 #v-serve ul.teams{margin-bottom:28px}@media(min-width:900px){#v-serve ul.teams{grid-template-columns:repeat(3,1fr)}}
+.faq{margin-top:clamp(36px,6vw,56px)}.faq h2{text-align:center}.faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-top:12px;padding:0}.faq summary{padding:16px 20px;min-height:44px;font-weight:700;cursor:pointer}.faq details p{margin:0;padding:0 20px 18px;color:var(--soft)}
 footer{background:var(--card);border-top:1px solid var(--line);padding:clamp(48px,6vw,88px) var(--g)}
 footer h2{font-size:22px}
 footer form{max-width:440px}
@@ -315,6 +317,13 @@ footer form{max-width:440px}
    <li><h2>त्यसपछि?</h2><p>मण्डलीको नियमित हुने जवान, दिदीबहिनी वा बाल संगतिमा जोडिन सक्नुहुनेछ। केही सोध्नु परे <a href="#contact">हामीलाई सम्पर्क गर्नुहोस्</a>।</p>
     <div class="btns"><button type="button" class="btn o wa">WhatsApp मा सोध्नुहोस्</button></div></li>
   </ol>
+  <div class="faq"><h2>धेरैले सोध्ने प्रश्नहरू</h2>
+  <details><summary>आराधना संगति कति लामो हुन्छ?</summary><p>करिब २ घण्टा।</p></details>
+  <details><summary>कुन भाषामा हुन्छ?</summary><p>नेपाली भाषामा।</p></details>
+  <details><summary>बच्चाहरू ल्याउन मिल्छ?</summary><p>मिल्छ। हरेक शनिबार मुख्य आराधना संगतिकै समयमा बाल संगति हुन्छ।</p></details>
+  <details><summary>आउन-जान गाडी छ?</summary><p>छ। तोकिएका स्थानहरूबाट विना शुल्क यातायात उपलब्ध छ। माथि “कहाँ र कसरी आउने?” हेर्नुहोस्।</p></details>
+  <details><summary>भेटी दिनैपर्छ?</summary><p>पर्दैन। भेटी ऐच्छिक हो।</p></details>
+  </div>
   </div></div>
  </div>
 
@@ -434,13 +443,47 @@ footer form{max-width:440px}
  <div class="sec body"><div class="wrap narrow">
   <div class="row"><h3>हामी के जानकारी लिन्छौँ?</h3><p>तपाईंले फारममा आफैँ लेख्नुभएको कुरा मात्र: नाम, फोन नम्बर, इमेल, नेपालको घर र अहिले बस्ने ठाउँ, प्रार्थनाको विषय र सन्देश।</p></div>
   <div class="row"><h3>किन लिन्छौँ?</h3><p>तपाईंको लागि प्रार्थना गर्न, तपाईंलाई स्वागत गर्न, सम्पर्क गर्न, सेवामा जोड्न र मासिक खबर पठाउन।</p></div>
-  <div class="row"><h3>कसले हेर्छ?</h3><p>प्रार्थनाको विषय पास्टर र प्रार्थना टोलीले। अन्य जानकारी सम्बन्धित अगुवाहरूले। हामी तपाईंको जानकारी बेच्दैनौँ।</p></div>
+  <div class="row"><h3>कसले हेर्छ?</h3><p>प्रार्थनाको विषय पास्टर र प्रार्थना टोलीले। अन्य जानकारी सम्बन्धित अगुवाहरूले। हामी तपाईंको जानकारी बेच्दैनौँ। कानुनले आवश्यक परेमा वा सरकारी निकायले माग गरेमा तपाईंको जानकारी उपलब्ध गराउन सकिन्छ।</p></div>
   <div class="row"><h3>मञ्चबाट पढिने परिचय</h3><p>“परिचय पठाउनुहोस्” फारममा लेखिएको परिचय आराधना संगतिमा मञ्चबाट पढिन्छ। फोन नम्बर र इमेल पढिँदैन। अरूको परिचय पठाउनुअघि उहाँको अनुमति लिनुहोस्।</p></div>
   <div class="row"><h3>१८ वर्षमुनिका</h3><p>१८ वर्ष नपुगेका व्यक्तिले आमाबुबा वा अभिभावकको अनुमति लिएर मात्र जानकारी पठाउनुहोस्।</p></div>
   <div class="row"><h3>कति समय राख्छौँ?</h3><p>आवश्यक परेसम्म मात्र। त्यसपछि हटाइन्छ।</p></div>
   <div class="row"><h3>प्राविधिक जानकारी</h3><p>यो वेबसाइटले विज्ञापन वा तपाईंलाई पछ्याउने (tracking) साधन प्रयोग गर्दैन। वेबसाइट राखिएको सेवा (GitHub) र अक्षर (Google Fonts) उपलब्ध गराउने सेवाले IP ठेगाना जस्ता प्राविधिक जानकारी पाउन सक्छन्।</p></div>
   <div class="row"><h3>तपाईंको अधिकार</h3><p>आफ्नो जानकारी हेर्न, सच्याउन वा हटाउन चाहनुभएमा <a href="mailto:nrncministry@gmail.com">nrncministry@gmail.com</a> मा लेख्नुहोस्।</p></div>
  </div></div>
+</section>
+
+<!-- REGISTER: not linked anywhere on purpose; open with #register -->
+<section class="view" id="v-register">
+ <div class="page-head"><h1>व्यक्तिगत विवरण</h1><p class="lead">मण्डलीको अभिलेखको लागि आफ्नो विवरण भर्नुहोस्।</p></div>
+ <div class="sec body"><div class="wrap form-wrap"><div class="card"><form id="regForm" novalidate>
+  <h2>तपाईंको बारेमा</h2>
+  <label>पहिलो नाम (First Name) *<input id="r_first" name="r_first" autocomplete="given-name" required></label>
+  <label>थर (Last Name) *<input id="r_last" name="r_last" autocomplete="family-name" required></label>
+  <label>लिङ्ग<select id="r_gender" name="r_gender" ><option value="">छान्नुहोस्</option><option>पुरुष</option><option>महिला</option></select></label>
+  <label>जन्म मिति<input id="r_dob" name="r_dob" type="date"></label>
+  <label>वैवाहिक स्थिति *<select id="r_marital" name="r_marital" required><option value="">छान्नुहोस्</option><option>अविवाहित</option><option>विवाहित</option><option>विधवा / विधुर</option><option>सम्बन्ध विच्छेद</option></select></label>
+  <label>फोन नम्बर *<input id="r_phone" name="r_phone" type="tel" autocomplete="tel" required></label>
+  <label>इमेल<input id="r_email" name="r_email" type="email" autocomplete="email"></label>
+  <label>Emirates ID नम्बर *<input id="r_eid" name="r_eid" inputmode="numeric" placeholder="784-XXXX-XXXXXXX-X" pattern="784-?[0-9]{4}-?[0-9]{7}-?[0-9]" required autocomplete="off"></label>
+  <label>UAE मा अहिले कहाँ बस्नुहुन्छ?<input id="r_area" name="r_area" ></label>
+  <h2>नेपालमा</h2>
+  <label>नेपालको ठाउँको नाम<input id="r_place" name="r_place" ></label>
+  <label>नेपालमा कुन मण्डलीमा हुनुहुन्थ्यो?<input id="r_church" name="r_church" ></label>
+  <h2>आत्मिक जीवन र सेवा</h2>
+  <label>बप्तिस्मा लिनुभएको छ?<select id="r_baptism" name="r_baptism" ><option value="">छान्नुहोस्</option><option>छ</option><option>छैन</option></select></label>
+  <label>NRNC मा कहिलेदेखि आउनुहुन्छ?<input id="r_since" name="r_since" placeholder="जस्तै: २०२३"></label>
+  <fieldset><legend>तपाईं कुनै पदमा नियुक्त हुनुभएको छ?</legend><label class="chk"><input type="checkbox" id="r_role0" name="r_role" value="पास्टर"> पास्टर</label><label class="chk"><input type="checkbox" id="r_role1" name="r_role" value="एल्डर"> एल्डर</label><label class="chk"><input type="checkbox" id="r_role2" name="r_role" value="डिकन"> डिकन</label><label class="chk"><input type="checkbox" id="r_role3" name="r_role" value="अन्य"> अन्य</label><label class="chk"><input type="checkbox" id="r_role4" name="r_role" value="छैन"> छैन</label></fieldset>
+  <label>पहिले कुनै सेवामा काम गर्नुभएको छ?<select id="r_served" name="r_served" ><option value="">छान्नुहोस्</option><option>छ</option><option>छैन</option></select></label>
+  <label>छ भने, कुन सेवामा?<input id="r_served_where" name="r_served_where" ></label>
+  <fieldset><legend>कुन सेवामा तपाईंको वरदान छ वा गर्न चाहनुहुन्छ?</legend><label class="chk"><input type="checkbox" id="r_gift0" name="r_gift" value="प्रशंसा र आराधना"> प्रशंसा र आराधना</label><label class="chk"><input type="checkbox" id="r_gift1" name="r_gift" value="अशर"> अशर</label><label class="chk"><input type="checkbox" id="r_gift2" name="r_gift" value="Youth In Ministry"> Youth In Ministry</label><label class="chk"><input type="checkbox" id="r_gift3" name="r_gift" value="बाल संगति"> बाल संगति</label><label class="chk"><input type="checkbox" id="r_gift4" name="r_gift" value="प्रार्थना"> प्रार्थना</label><label class="chk"><input type="checkbox" id="r_gift5" name="r_gift" value="यातायात"> यातायात</label><label class="chk"><input type="checkbox" id="r_gift6" name="r_gift" value="मिडिया र प्रविधि"> मिडिया र प्रविधि</label><label class="chk"><input type="checkbox" id="r_gift7" name="r_gift" value="अन्य"> अन्य</label></fieldset>
+  <h2>आपतकालीन सम्पर्क</h2>
+  <label>नाम<input id="r_ename" name="r_ename" ></label>
+  <label>फोन नम्बर<input id="r_ephone" name="r_ephone" type="tel"></label>
+  <p class="small">कानुनले आवश्यक परेमा वा सरकारी निकायले माग गरेमा तपाईंको जानकारी उपलब्ध गराउन सकिन्छ।</p>
+  <label class="chk"><input type="checkbox" id="r_agree" name="r_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
+  <button class="btn" type="submit">विवरण पठाउनुहोस्</button>
+  <div class="ok" id="regOk" role="status"></div>
+ </form></div></div></div>
 </section>
 
 <!-- CONTACT -->
@@ -545,7 +588,7 @@ function route() {
  let v = location.hash.slice(1);
  const guest = v === 'guest'; // the second choice on the first-visit page
  if (guest) v = 'start';
- if (v !== 'privacy' && !views.some(x => x[0] === v)) v = 'home';
+ if (v !== 'privacy' && v !== 'register' && !views.some(x => x[0] === v)) v = 'home';
  $('p-start').hidden = guest;
  $('p-guest').hidden = !guest;
  document.querySelectorAll('[data-s]').forEach(a => a.dataset.s === (guest ? 'guest' : 'start') ? a.setAttribute('aria-current','true') : a.removeAttribute('aria-current'));
@@ -726,12 +769,12 @@ function wire(formId, okId, need, msg) {
  f.addEventListener('submit', e => {
   e.preventDefault();
   need.forEach(id => clear($(id)));
-  const miss = need.filter(id => !$(id).closest('[hidden]') && !($(id).type === 'checkbox' ? $(id).checked : $(id).value.trim()));
+  const miss = need.filter(id => !$(id).closest('[hidden]') && ($(id).pattern && $(id).value && !$(id).checkValidity() || !($(id).type === 'checkbox' ? $(id).checked : $(id).value.trim())));
   if (miss.length) {
    miss.forEach(id => {
     const el = $(id), m = document.createElement('span');
     m.id = id + '_err'; m.className = 'ferr';
-    m.textContent = el.type === 'checkbox' ? 'यहाँ ठीक चिह्न लगाउनुहोस्।' : 'यो ठाउँ भर्नुहोस्।';
+    m.textContent = el.pattern && el.value ? 'सही नम्बर लेख्नुहोस्।' : el.type === 'checkbox' ? 'यहाँ ठीक चिह्न लगाउनुहोस्।' : 'यो ठाउँ भर्नुहोस्।';
     el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', m.id);
     (el.type === 'checkbox' ? el.closest('label') : el).after(m);
    });
@@ -747,6 +790,7 @@ function wire(formId, okId, need, msg) {
 wire('guestForm', 'guestOk', ['g_name','g_by','g_agree'], 'धन्यवाद! परिचय आराधना संगति अघि मञ्चबाट पढिनेछ।');
 wire('prayerForm', 'prayerOk', ['p_name','p_text','p_agree'], 'धन्यवाद! हामी तपाईंका लागि प्रार्थना गर्नेछौँ।');
 wire('contactForm', 'contactOk', ['c_name','c_reach','c_msg','c_agree'], 'धन्यवाद! हामी चाँडै सम्पर्क गर्नेछौँ।');
+wire('regForm', 'regOk', ['r_first','r_last','r_marital','r_phone','r_eid','r_agree'], 'धन्यवाद!');
 wire('serveForm', 'serveOk', ['s_name','s_phone','s_team','s_ok','s_agree'], 'धन्यवाद! टोलीका अगुवाले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
 const skill = () => { $('s_skillRow').hidden = $('s_team').value !== 'music'; };
 $('s_team').addEventListener('change', skill);
