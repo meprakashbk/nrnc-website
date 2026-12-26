@@ -334,6 +334,7 @@ footer form{max-width:440px}
     <label>अरू केही भन्न चाहनुहुन्छ? (ऐच्छिक)<textarea id="g_note" name="g_note" maxlength="200" style="min-height:80px"></textarea></label>
     <label>फोन नम्बर<span class="h">केही सोध्नु परे मात्र फोन गर्छौँ</span><input id="g_phone" name="g_phone" type="tel" inputmode="tel"></label>
     <label>इमेल<input id="g_email" name="g_email" type="email" autocomplete="email"></label>
+    <label class="chk"><input type="checkbox" id="g_agree" name="g_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
     <button class="btn" type="submit">परिचय पठाउनुहोस्</button>
     <div class="ok" id="guestOk" role="status"></div>
    </form></div></div></div>
@@ -350,6 +351,7 @@ footer form{max-width:440px}
    <label>फोन नम्बर<input id="p_phone" name="p_phone" type="tel" autocomplete="tel"></label>
    <label>इमेल<input id="p_email" name="p_email" type="email" autocomplete="email"></label>
    <p class="small">तपाईंको अनुमति बिना मण्डलीमा भनिने छैन।</p>
+   <label class="chk"><input type="checkbox" id="p_agree" name="p_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
    <button class="btn" type="submit">पठाउनुहोस्</button>
    <div class="ok" id="prayerOk" role="status"></div>
   </form></div></div></div>
@@ -392,6 +394,7 @@ footer form{max-width:440px}
    <label>कहाँ जोडिन चाहनुहुन्छ? *<select id="s_team" name="s_team" required><option value="">छान्नुहोस्</option><option value="music">प्रशंसा र आराधना टोली</option><option value="usher">अशर टोली</option><option value="youth">Youth In Ministry</option></select></label>
    <label id="s_skillRow" hidden>के गाउनुहुन्छ वा बजाउनुहुन्छ?<input id="s_skill" name="s_skill" placeholder="जस्तै: गायन, गिटार, मादल"></label>
    <label class="chk"><input type="checkbox" id="s_ok" name="s_ok"> <span>म १८ वर्ष पुगेको छु, वा अभिभावकको अनुमति लिएको छु। *</span></label>
+   <label class="chk"><input type="checkbox" id="s_agree" name="s_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
    <button class="btn" type="submit">पठाउनुहोस्</button>
    <div class="ok" id="serveOk" role="status"></div>
   </form>
@@ -425,6 +428,21 @@ footer form{max-width:440px}
  </div></div>
 </section>
 
+<!-- PRIVACY -->
+<section class="view" id="v-privacy">
+ <div class="page-head"><h1>गोपनीयता नीति</h1><p class="lead">तपाईंको जानकारी हामी कसरी प्रयोग गर्छौँ।</p></div>
+ <div class="sec body"><div class="wrap narrow">
+  <div class="row"><h3>हामी के जानकारी लिन्छौँ?</h3><p>तपाईंले फारममा आफैँ लेख्नुभएको कुरा मात्र: नाम, फोन नम्बर, इमेल, नेपालको घर र अहिले बस्ने ठाउँ, प्रार्थनाको विषय र सन्देश।</p></div>
+  <div class="row"><h3>किन लिन्छौँ?</h3><p>तपाईंको लागि प्रार्थना गर्न, तपाईंलाई स्वागत गर्न, सम्पर्क गर्न, सेवामा जोड्न र मासिक खबर पठाउन।</p></div>
+  <div class="row"><h3>कसले हेर्छ?</h3><p>प्रार्थनाको विषय पास्टर र प्रार्थना टोलीले। अन्य जानकारी सम्बन्धित अगुवाहरूले। हामी तपाईंको जानकारी बेच्दैनौँ।</p></div>
+  <div class="row"><h3>मञ्चबाट पढिने परिचय</h3><p>“परिचय पठाउनुहोस्” फारममा लेखिएको परिचय आराधना संगतिमा मञ्चबाट पढिन्छ। फोन नम्बर र इमेल पढिँदैन। अरूको परिचय पठाउनुअघि उहाँको अनुमति लिनुहोस्।</p></div>
+  <div class="row"><h3>१८ वर्षमुनिका</h3><p>१८ वर्ष नपुगेका व्यक्तिले आमाबुबा वा अभिभावकको अनुमति लिएर मात्र जानकारी पठाउनुहोस्।</p></div>
+  <div class="row"><h3>कति समय राख्छौँ?</h3><p>आवश्यक परेसम्म मात्र। त्यसपछि हटाइन्छ।</p></div>
+  <div class="row"><h3>प्राविधिक जानकारी</h3><p>यो वेबसाइटले विज्ञापन वा तपाईंलाई पछ्याउने (tracking) साधन प्रयोग गर्दैन। वेबसाइट राखिएको सेवा (GitHub) र अक्षर (Google Fonts) उपलब्ध गराउने सेवाले IP ठेगाना जस्ता प्राविधिक जानकारी पाउन सक्छन्।</p></div>
+  <div class="row"><h3>तपाईंको अधिकार</h3><p>आफ्नो जानकारी हेर्न, सच्याउन वा हटाउन चाहनुभएमा <a href="mailto:nrncministry@gmail.com">nrncministry@gmail.com</a> मा लेख्नुहोस्।</p></div>
+ </div></div>
+</section>
+
 <!-- CONTACT -->
 <section class="view" id="v-contact">
  <div class="page-head"><h1>सम्पर्क</h1></div>
@@ -445,6 +463,7 @@ footer form{max-width:440px}
     <label>नाम *<input id="c_name" name="c_name" required></label>
     <label>फोन वा इमेल *<input id="c_reach" name="c_reach" required></label>
     <label>सन्देश *<textarea id="c_msg" name="c_msg" required></textarea></label>
+    <label class="chk"><input type="checkbox" id="c_agree" name="c_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
     <button class="btn" type="submit">सन्देश पठाउनुहोस्</button>
     <div class="ok" id="contactOk" role="status"></div>
    </form>
@@ -461,6 +480,7 @@ footer form{max-width:440px}
    <form id="newsForm" novalidate>
     <label>नाम<input id="n_name" name="n_name"></label>
     <label>इमेल वा WhatsApp नम्बर *<input id="n_reach" name="n_reach" required></label>
+    <label class="chk"><input type="checkbox" id="n_agree" name="n_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
     <button class="btn" type="submit">पठाइदिनुहोस्</button>
     <div class="ok" id="newsOk" role="status"></div>
    </form>
@@ -470,6 +490,7 @@ footer form{max-width:440px}
    <p>न्यू रिभाइभल नेपाली चर्च</p>
    <p class="soft">Brethren Church Center, अल अहलिया अस्पताल (Al Ahalia Hospital) नजिक, <span style="white-space:nowrap">वर्कर भिलेज</span> <span style="white-space:nowrap">(Worker Village),</span> मुशाफा, अबुधाबी</p>
    <p><a href="mailto:nrncministry@gmail.com">nrncministry@gmail.com</a><br><span class="social"><a href="https://facebook.com/nrncministry" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.300 0-3.9 1.4-3.9 4v2.200H7.900v3h2.600V21z"/></svg></a><a href="https://www.tiktok.com/@nrncministry" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.2 3h2.700c.2 2 1.600 3.600 3.600 3.900v2.800c-1.3 0-2.6-.4-3.600-1.100v6.2a5.800 5.800 0 1 1-5.800-5.800c.3 0 .6 0 .9.100v2.900a2.900 2.900 0 1 0 2.200 2.800z"/></svg></a><a href="https://www.youtube.com/nrncministry" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M5.500 5.500h13A3.500 3.500 0 0 1 22 9v6a3.500 3.500 0 0 1-3.500 3.500h-13A3.500 3.500 0 0 1 2 15V9a3.500 3.500 0 0 1 3.500-3.500zM10 9v6l5.200-3z"/></svg></a></span></p>
+   <p class="privline"><a href="#privacy">गोपनीयता नीति</a></p>
    <div class="fl" id="footLinks"></div>
    <p class="soft">© NRNC</p>
   </div>
@@ -524,7 +545,7 @@ function route() {
  let v = location.hash.slice(1);
  const guest = v === 'guest'; // the second choice on the first-visit page
  if (guest) v = 'start';
- if (!views.some(x => x[0] === v)) v = 'home';
+ if (v !== 'privacy' && !views.some(x => x[0] === v)) v = 'home';
  $('p-start').hidden = guest;
  $('p-guest').hidden = !guest;
  document.querySelectorAll('[data-s]').forEach(a => a.dataset.s === (guest ? 'guest' : 'start') ? a.setAttribute('aria-current','true') : a.removeAttribute('aria-current'));
@@ -723,14 +744,14 @@ function wire(formId, okId, need, msg) {
   f.reset();
  });
 }
-wire('guestForm', 'guestOk', ['g_name','g_by'], 'धन्यवाद! परिचय आराधना संगति अघि मञ्चबाट पढिनेछ।');
-wire('prayerForm', 'prayerOk', ['p_name','p_text'], 'धन्यवाद! हामी तपाईंका लागि प्रार्थना गर्नेछौँ।');
-wire('contactForm', 'contactOk', ['c_name','c_reach','c_msg'], 'धन्यवाद! हामी चाँडै सम्पर्क गर्नेछौँ।');
-wire('serveForm', 'serveOk', ['s_name','s_phone','s_team','s_ok'], 'धन्यवाद! टोलीका अगुवाले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
+wire('guestForm', 'guestOk', ['g_name','g_by','g_agree'], 'धन्यवाद! परिचय आराधना संगति अघि मञ्चबाट पढिनेछ।');
+wire('prayerForm', 'prayerOk', ['p_name','p_text','p_agree'], 'धन्यवाद! हामी तपाईंका लागि प्रार्थना गर्नेछौँ।');
+wire('contactForm', 'contactOk', ['c_name','c_reach','c_msg','c_agree'], 'धन्यवाद! हामी चाँडै सम्पर्क गर्नेछौँ।');
+wire('serveForm', 'serveOk', ['s_name','s_phone','s_team','s_ok','s_agree'], 'धन्यवाद! टोलीका अगुवाले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
 const skill = () => { $('s_skillRow').hidden = $('s_team').value !== 'music'; };
 $('s_team').addEventListener('change', skill);
 $('serveForm').addEventListener('reset', () => setTimeout(skill));
-wire('newsForm', 'newsOk', ['n_reach'], 'धन्यवाद! तपाईंको नाम न्युजलेटरमा लेखियो।');
+wire('newsForm', 'newsOk', ['n_reach','n_agree'], 'धन्यवाद! तपाईंको नाम न्युजलेटरमा लेखियो।');
 
 addEventListener('keydown', e => { if (e.key === 'Escape' && panel.classList.contains('open')) { menuBtn.click(); menuBtn.focus(); } });
 const icon = document.createElement('link');
