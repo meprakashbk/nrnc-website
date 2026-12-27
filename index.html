@@ -208,7 +208,7 @@ summary::before{content:"+";font-size:22px}details[open] summary::before{content
 @media(max-width:520px){.groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 #regForm h2{margin:26px 0 4px;font-size:19px}#regForm h2:first-child{margin-top:0}
-.req>details{margin-top:14px}.req>details>summary{font-weight:700;font-size:19px;cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:flex-start;gap:10px}.req h3{margin:22px 0 0}.req input[type=file]{padding:10px;font-size:14px}
+
 #v-about h2.sub{margin-top:clamp(40px,6vw,64px)}.people li{text-align:center}.people span{display:block;font-weight:400;font-size:14px;color:var(--soft)}
 .people img{display:block;width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;border-radius:14px;margin-bottom:10px}
 .social{display:inline-flex;gap:10px;margin-top:6px}.social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--violet);transition:background-color .2s,color .2s}.social a:hover,.social a:focus-visible{background:var(--violet);color:var(--white)}.social svg{width:21px;height:21px}
@@ -235,7 +235,7 @@ summary::before{content:"+";font-size:22px}details[open] summary::before{content
 .banner.top>img{filter:brightness(1.22) saturate(1.2)}
 .k-f{border-radius:1px}.k-s{width:9px;height:9px}
 .mstep{display:none}.mstep.on{display:block}.mstep>label{margin-top:14px}.mstep .btns{margin-top:16px}
-#v-privacy .row h2,.req form h2{font-size:19px;text-align:left;margin:0 0 4px}.req form h2{margin-top:14px}
+#v-privacy .row h2{font-size:19px;text-align:left;margin:0 0 4px}
 @media(max-width:400px){.calbar{gap:6px}.calbar button{padding-inline:8px}.calbar h2{flex:1 1 90px;font-size:17px}#calToday{padding:0 12px}}
 @media(min-width:1081px) and (max-width:1240px){nav.top{gap:14px}nav.top a{font-size:14px}}
 /* layout pass */
@@ -272,7 +272,6 @@ nav.dock a{padding-block:4px}header .bar{padding-block:6px}}
 /* polish pass */
 #v-privacy .row p+p{margin-top:10px}
 #noticeList>p{padding:28px 20px;border:1px dashed var(--line);border-radius:var(--r)}
-.req>.small{text-align:center;text-wrap:balance}
 html{caret-color:var(--violet)}a{text-underline-offset:4px}
 #transport .route{list-style:none;margin:8px 0 0;padding:0}
 #transport .route li{position:relative;padding:3px 0 3px 26px;line-height:1.6;border:0}
@@ -292,6 +291,39 @@ html{caret-color:var(--violet)}a{text-underline-offset:4px}
 #transport details[open]>summary{background:var(--tint-warm);color:var(--violet);pointer-events:none}
 #transport .stopbox{position:absolute;top:0;bottom:0;left:calc(44% + 28px);right:0;padding:20px 22px;border:1px solid var(--line);border-radius:var(--r)}
 #transport .route{margin:0 0 16px}}
+/* request page */
+.req{max-width:1000px}
+.rpick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rpick button{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:16px;cursor:pointer}
+.rpick button:hover{border-color:var(--violet)}
+.rpick svg{width:30px;height:30px;fill:none;stroke:var(--violet);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.rpick b{font-size:18px;line-height:1.5}.rpick span{font-size:14px;line-height:1.7;color:var(--soft)}
+.rpick small{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);align-self:stretch;font-size:14px;line-height:1.6}
+.rpick button[aria-expanded="true"]{background:var(--tint-warm);border:2px solid var(--violet);padding:15px}
+.rpanel{max-width:760px;margin:24px auto 0;scroll-margin-top:84px}
+.rpanel>h2{margin:0}.rpanel>h2:focus{outline:none}.rpanel>.small{margin:4px 0 0;color:var(--soft)}
+.rpanel form,.rpanel .mstep.on{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.rpanel form{margin-top:8px}.rpanel .mstep>label{margin-top:0}
+.rpanel label{display:flex;flex-direction:column;gap:6px}.rpanel label>input,.rpanel label>select{margin-top:auto}
+.rpanel label.chk{flex-direction:row;gap:10px}
+.rpanel h3,.rpanel h4{margin:14px 0 0;padding-bottom:8px;border-bottom:1px solid var(--line);font-size:18px;text-align:left;color:var(--violet)}
+.rpanel h4{font-size:17px}
+.rpanel input[type=file]{padding:12px;border-style:dashed;background:var(--tint-warm);font-size:14px}
+.rpanel input[type=file]::file-selector-button{font:inherit;margin-right:10px;padding:4px 14px;border:1px solid var(--input-line);border-radius:99px;background:var(--white);color:var(--ink);cursor:pointer}
+.rpanel .btns{display:flex;flex-direction:row-reverse;justify-content:space-between;gap:10px;margin:0}
+.rpanel .btns>.btn{flex:1}
+.prog{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.prog li{padding-top:8px;border-top:4px solid var(--line);font-size:14px;font-weight:600;color:var(--soft)}
+.prog li.done{border-color:var(--violet)}.prog li[aria-current]{border-color:var(--violet);color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.rpanel h3.sr{margin:0;padding:0;border:0}
+.rnote{max-width:34em;margin:24px auto 0;text-align:center;text-wrap:balance;color:var(--soft)}
+@media(min-width:700px){
+.rpanel form,.rpanel .mstep.on{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+.rpanel form>:not(label),.rpanel .mstep>:not(label),.rpanel label.chk,.rpanel label:has(textarea){grid-column:1/-1}
+.rpanel form>.mstep{grid-column:1/-1}
+.rpanel label:has(#mg_church,#mb_church,#mg_family,#mb_family){grid-column:1/-1}}
+@media(min-width:900px){.rpick{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
 footer{background:var(--card);border-top:1px solid var(--line);padding:clamp(48px,6vw,88px) var(--g)}
 footer h2{font-size:22px}
 footer form{max-width:440px}
@@ -556,43 +588,49 @@ footer form{max-width:440px}
 <!-- REQUESTS -->
 <section class="view" id="v-request">
  <div class="page-head"><h1>अनुरोध</h1><p class="lead">कुन अनुरोध पठाउन चाहनुहुन्छ? तल छान्नुहोस्।</p></div>
- <div class="sec body"><div class="wrap form-wrap req">
-  <p class="small">यो जानकारी तोकिएका अगुवाहरूले मात्र हेर्नुहुनेछ। कानुनले आवश्यक परेमा वा सरकारी निकायले माग गरेमा उपलब्ध गराउन सकिन्छ।</p>
-  <details class="card"><summary>ग्रहण अनुरोध</summary><form id="accForm" novalidate>
-  <label>पूरा नाम *<input id="a_name" name="a_name" required ></label><label>फोन नम्बर *<input id="a_phone" name="a_phone" required type="tel"></label><label>इमेल<input id="a_mail" name="a_mail" type="email" autocomplete="email"></label><label>UAE मा अहिले कहाँ बस्नुहुन्छ?<input id="a_area" name="a_area" ></label><label>तपाईंलाई कसले मण्डलीमा ल्याउनुभयो?<input id="a_by" name="a_by" ></label><label>पास्टरसँग कहिले कुरा गर्न चाहनुहुन्छ?<input id="a_when" name="a_when" ></label>
+ <div class="sec body"><div class="wrap req">
+  <div class="rpick">
+   <button type="button" data-req="acc" aria-controls="rp-acc" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.500-4.500-7.500-10.2A4.2 4.2 0 0 1 12 7.200a4.2 4.2 0 0 1 7.500 2.600C19.500 15.500 12 20 12 20Z"/></svg><b>ग्रहण अनुरोध</b><span>प्रभु येशूलाई ग्रहण गर्न चाहनेका लागि।</span><small>कागजात चाहिँदैन</small></button>
+   <button type="button" data-req="bap" aria-controls="rp-bap" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.800 6 11.200a6 6 0 0 1-12 0C6 9.800 12 3 12 3Z"/></svg><b>बप्तिस्मा अनुरोध</b><span>बप्तिस्मा लिन चाहनेका लागि।</span><small>फोटो र Emirates ID (ऐच्छिक)</small></button>
+   <button type="button" data-req="mar" aria-controls="rp-mar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="14" r="5.500"/><circle cx="15" cy="14" r="5.500"/><path d="M10 4h4l-2 3Z"/></svg><b>विवाह अनुरोध</b><span>दुलहा र दुलही दुवैको विवरण, ३ भागमा।</span><small>प्रमाणपत्र र Passport / Emirates ID</small></button>
+   <button type="button" data-req="ded" aria-controls="rp-ded" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3.500"/><path d="M5.500 20c0-4 2.900-7 6.500-7s6.500 3 6.500 7"/></svg><b>बाल अर्पण अनुरोध</b><span>बच्चालाई प्रभुमा अर्पण गर्न।</span><small>जन्मदर्ता प्रमाणपत्र (ऐच्छिक)</small></button>
+  </div>
+  <div class="card rpanel" id="rp-acc" hidden><h2 tabindex="-1">ग्रहण अनुरोध</h2><p class="small">* चिन्ह भएका ठाउँ भर्नैपर्छ।</p><form id="accForm" novalidate>
+  <h3>तपाईंको विवरण</h3><label>पूरा नाम *<input id="a_name" name="a_name" required ></label><label>फोन नम्बर *<input id="a_phone" name="a_phone" required type="tel"></label><label>इमेल<input id="a_mail" name="a_mail" type="email" autocomplete="email"></label><label>UAE मा अहिले कहाँ बस्नुहुन्छ?<input id="a_area" name="a_area" ></label><h3>थप कुरा</h3><label>तपाईंलाई कसले मण्डलीमा ल्याउनुभयो?<input id="a_by" name="a_by" ></label><label>पास्टरसँग कहिले कुरा गर्न चाहनुहुन्छ?<input id="a_when" name="a_when" ></label>
   <label class="chk"><input type="checkbox" id="acc_agree" name="acc_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
   <button class="btn" type="submit">अनुरोध पठाउनुहोस्</button>
   <div class="ok" id="accOk" role="status"></div>
- </form></details>
-  <details class="card"><summary>बप्तिस्मा अनुरोध</summary><form id="bapForm" novalidate>
-  <label>पूरा नाम *<input id="b_name" name="b_name" required ></label><label>जन्म मिति (DD-MM-YYYY) *<input id="b_dob" name="b_dob" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" required></label><label>फोन नम्बर *<input id="b_phone" name="b_phone" required type="tel"></label><label>इमेल<input id="b_mail" name="b_mail" type="email" autocomplete="email"></label><label>तपाईंले प्रभुलाई कहिले ग्रहण गर्नुभयो? *<input id="b_faith" name="b_faith" required ></label><label>NRNC मा कहिलेदेखि आउनुहुन्छ? *<input id="b_since" name="b_since" required ></label><label>तपाईंको संगति वा अगुवाको नाम<input id="b_leader" name="b_leader" ></label><label>१८ वर्षमुनि हुनुहुन्छ भने आमाबुबा वा अभिभावकको नाम र फोन<input id="b_guard" name="b_guard" ></label><label>तपाईंको फोटो<input id="b_photo" name="b_photo" type="file" accept="image/*,.pdf"></label><label>Emirates ID को प्रति<input id="b_id" name="b_id" type="file" accept="image/*,.pdf"></label>
+ </form></div>
+  <div class="card rpanel" id="rp-bap" hidden><h2 tabindex="-1">बप्तिस्मा अनुरोध</h2><p class="small">* चिन्ह भएका ठाउँ भर्नैपर्छ।</p><form id="bapForm" novalidate>
+  <h3>तपाईंको विवरण</h3><label>पूरा नाम *<input id="b_name" name="b_name" required ></label><label>जन्म मिति (DD-MM-YYYY) *<input id="b_dob" name="b_dob" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" required></label><label>फोन नम्बर *<input id="b_phone" name="b_phone" required type="tel"></label><label>इमेल<input id="b_mail" name="b_mail" type="email" autocomplete="email"></label><h3>विश्वास र संगति</h3><label>तपाईंले प्रभुलाई कहिले ग्रहण गर्नुभयो? *<input id="b_faith" name="b_faith" required ></label><label>NRNC मा कहिलेदेखि आउनुहुन्छ? *<input id="b_since" name="b_since" required ></label><label>तपाईंको संगति<input id="b_leader" name="b_leader" type="text"></label><label>अगुवाको नाम<input id="b_leadername" name="b_leadername" type="text"></label><label>अभिभावकको नाम (१८ वर्षमुनि भए)<input id="b_guard" name="b_guard" type="text"></label><label>अभिभावकको फोन (१८ वर्षमुनि भए)<input id="b_gphone" name="b_gphone" type="tel"></label><h3>कागजात</h3><label>तपाईंको फोटो<input id="b_photo" name="b_photo" type="file" accept="image/*,.pdf"></label><label>Emirates ID को प्रति<input id="b_id" name="b_id" type="file" accept="image/*,.pdf"></label>
   <label class="chk"><input type="checkbox" id="bap_agree" name="bap_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
   <button class="btn" type="submit">अनुरोध पठाउनुहोस्</button>
   <div class="ok" id="bapOk" role="status"></div>
- </form></details>
-  <details class="card"><summary>विवाह अनुरोध</summary><form id="marForm" novalidate>
-  <div class="mstep on"><p class="small">भाग १ / ३</p><h2>दुलहा</h2>
-  <label>पूरा नाम *<input id="mg_name" name="mg_name" required ></label><label>जन्म मिति (DD-MM-YYYY) *<input id="mg_dob" name="mg_dob" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" required></label><label>फोन नम्बर *<input id="mg_phone" name="mg_phone" required type="tel"></label><label>इमेल<input id="mg_mail" name="mg_mail" type="email" autocomplete="email"></label>
-  <label>हाल कुन मण्डलीमा हुनुहुन्छ? *<input id="mg_church" name="mg_church" required ></label><label>पास्टरको नाम र फोन *<input id="mg_pastor" name="mg_pastor" required ></label><label>बप्तिस्मा भएको मिति र मण्डली *<input id="mg_bapt" name="mg_bapt" required ></label>
-  <label>बुबा र आमाको नाम *<input id="mg_parents" name="mg_parents" required ></label><label>परिवारको सम्पर्क नम्बर *<input id="mg_family" name="mg_family" required type="tel"></label>
-  <label>बप्तिस्मा प्रमाणपत्र वा पास्टरको पुष्टि पत्र *<input id="mg_cert" name="mg_cert" required type="file" accept="image/*,.pdf"></label><label>Passport वा Emirates ID को प्रति *<input id="mg_id" name="mg_id" required type="file" accept="image/*,.pdf"></label><div class="btns"><button type="button" class="btn" data-step="1">अर्को: दुलही</button></div></div>
-  <div class="mstep"><p class="small">भाग २ / ३</p><h2>दुलही</h2>
-  <label>पूरा नाम *<input id="mb_name" name="mb_name" required ></label><label>जन्म मिति (DD-MM-YYYY) *<input id="mb_dob" name="mb_dob" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" required></label><label>फोन नम्बर *<input id="mb_phone" name="mb_phone" required type="tel"></label><label>इमेल<input id="mb_mail" name="mb_mail" type="email" autocomplete="email"></label>
-  <label>हाल कुन मण्डलीमा हुनुहुन्छ? *<input id="mb_church" name="mb_church" required ></label><label>पास्टरको नाम र फोन *<input id="mb_pastor" name="mb_pastor" required ></label><label>बप्तिस्मा भएको मिति र मण्डली *<input id="mb_bapt" name="mb_bapt" required ></label>
-  <label>बुबा र आमाको नाम *<input id="mb_parents" name="mb_parents" required ></label><label>परिवारको सम्पर्क नम्बर *<input id="mb_family" name="mb_family" required type="tel"></label>
-  <label>बप्तिस्मा प्रमाणपत्र वा पास्टरको पुष्टि पत्र *<input id="mb_cert" name="mb_cert" required type="file" accept="image/*,.pdf"></label><label>Passport वा Emirates ID को प्रति *<input id="mb_id" name="mb_id" required type="file" accept="image/*,.pdf"></label><div class="btns"><button type="button" class="btn" data-step="2">अर्को: विवाह</button><button type="button" class="btn o" data-step="0">पछाडि</button></div></div>
-  <div class="mstep"><p class="small">भाग ३ / ३</p><h2>विवाह</h2><label>विवाह गर्न चाहेको मिति (DD-MM-YYYY) *<input id="m_date" name="m_date" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" required></label><label>अरू केही भन्न चाहनुहुन्छ?<textarea id="m_note" name="m_note" style="min-height:80px"></textarea></label><p class="small">यो अनुरोध मात्र हो। मिति र आवश्यक कानुनी प्रक्रिया अगुवाहरूले पुष्टि गर्नुहुनेछ।</p>
+ </form></div>
+  <div class="card rpanel" id="rp-mar" hidden><h2 tabindex="-1">विवाह अनुरोध</h2><p class="small">* चिन्ह भएका ठाउँ भर्नैपर्छ।</p><form id="marForm" novalidate>
+  <div class="mstep on"><ol class="prog" aria-label="भाग १ / ३"><li aria-current="step">१. दुलहा</li><li>२. दुलही</li><li>३. विवाह</li></ol><h3 class="sr">दुलहा</h3>
+  <h4>व्यक्तिगत विवरण</h4><label>पूरा नाम *<input id="mg_name" name="mg_name" required ></label><label>जन्म मिति (DD-MM-YYYY) *<input id="mg_dob" name="mg_dob" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" required></label><label>फोन नम्बर *<input id="mg_phone" name="mg_phone" required type="tel"></label><label>इमेल<input id="mg_mail" name="mg_mail" type="email" autocomplete="email"></label>
+  <h4>मण्डली र बप्तिस्मा</h4><label>हाल कुन मण्डलीमा हुनुहुन्छ? *<input id="mg_church" name="mg_church" required ></label><label>पास्टरको नाम *<input id="mg_pastor" name="mg_pastor" required type="text"></label><label>पास्टरको फोन नम्बर *<input id="mg_pphone" name="mg_pphone" required type="tel"></label><label>बप्तिस्मा भएको मिति *<input id="mg_bapt" name="mg_bapt" required type="text"></label><label>कुन मण्डलीमा बप्तिस्मा भयो? *<input id="mg_bchurch" name="mg_bchurch" required type="text"></label>
+  <h4>परिवार</h4><label>बुबाको नाम *<input id="mg_parents" name="mg_parents" required type="text"></label><label>आमाको नाम *<input id="mg_mother" name="mg_mother" required type="text"></label><label>परिवारको सम्पर्क नम्बर *<input id="mg_family" name="mg_family" required type="tel"></label>
+  <h4>कागजात</h4><label>बप्तिस्मा प्रमाणपत्र वा पास्टरको पुष्टि पत्र *<input id="mg_cert" name="mg_cert" required type="file" accept="image/*,.pdf"></label><label>Passport वा Emirates ID को प्रति *<input id="mg_id" name="mg_id" required type="file" accept="image/*,.pdf"></label><div class="btns"><button type="button" class="btn" data-step="1">अर्को: दुलही</button></div></div>
+  <div class="mstep"><ol class="prog" aria-label="भाग २ / ३"><li class="done">१. दुलहा</li><li aria-current="step">२. दुलही</li><li>३. विवाह</li></ol><h3 class="sr">दुलही</h3>
+  <h4>व्यक्तिगत विवरण</h4><label>पूरा नाम *<input id="mb_name" name="mb_name" required ></label><label>जन्म मिति (DD-MM-YYYY) *<input id="mb_dob" name="mb_dob" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" required></label><label>फोन नम्बर *<input id="mb_phone" name="mb_phone" required type="tel"></label><label>इमेल<input id="mb_mail" name="mb_mail" type="email" autocomplete="email"></label>
+  <h4>मण्डली र बप्तिस्मा</h4><label>हाल कुन मण्डलीमा हुनुहुन्छ? *<input id="mb_church" name="mb_church" required ></label><label>पास्टरको नाम *<input id="mb_pastor" name="mb_pastor" required type="text"></label><label>पास्टरको फोन नम्बर *<input id="mb_pphone" name="mb_pphone" required type="tel"></label><label>बप्तिस्मा भएको मिति *<input id="mb_bapt" name="mb_bapt" required type="text"></label><label>कुन मण्डलीमा बप्तिस्मा भयो? *<input id="mb_bchurch" name="mb_bchurch" required type="text"></label>
+  <h4>परिवार</h4><label>बुबाको नाम *<input id="mb_parents" name="mb_parents" required type="text"></label><label>आमाको नाम *<input id="mb_mother" name="mb_mother" required type="text"></label><label>परिवारको सम्पर्क नम्बर *<input id="mb_family" name="mb_family" required type="tel"></label>
+  <h4>कागजात</h4><label>बप्तिस्मा प्रमाणपत्र वा पास्टरको पुष्टि पत्र *<input id="mb_cert" name="mb_cert" required type="file" accept="image/*,.pdf"></label><label>Passport वा Emirates ID को प्रति *<input id="mb_id" name="mb_id" required type="file" accept="image/*,.pdf"></label><div class="btns"><button type="button" class="btn" data-step="2">अर्को: विवाह</button><button type="button" class="btn o" data-step="0">पछाडि</button></div></div>
+  <div class="mstep"><ol class="prog" aria-label="भाग ३ / ३"><li class="done">१. दुलहा</li><li class="done">२. दुलही</li><li aria-current="step">३. विवाह</li></ol><h3 class="sr">विवाह</h3><label>विवाह गर्न चाहेको मिति (DD-MM-YYYY) *<input id="m_date" name="m_date" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" required></label><label>अरू केही भन्न चाहनुहुन्छ?<textarea id="m_note" name="m_note" style="min-height:80px"></textarea></label><p class="small">यो अनुरोध मात्र हो। मिति र आवश्यक कानुनी प्रक्रिया अगुवाहरूले पुष्टि गर्नुहुनेछ।</p>
   <label class="chk"><input type="checkbox" id="mar_agree" name="mar_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
   <button class="btn" type="submit">अनुरोध पठाउनुहोस्</button>
   <button type="button" class="btn o" data-step="1">पछाडि</button></div>
   <div class="ok" id="marOk" role="status"></div>
- </form></details>
-  <details class="card"><summary>बाल अर्पण अनुरोध</summary><form id="dedForm" novalidate>
-  <label>बच्चाको पूरा नाम *<input id="d_name" name="d_name" required ></label><label>जन्म मिति (DD-MM-YYYY) *<input id="d_dob" name="d_dob" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" required></label><label>लिङ्ग<select id="d_sex" name="d_sex"><option value="">छान्नुहोस्</option><option>छोरा</option><option>छोरी</option></select></label><label>बुबाको नाम *<input id="d_father" name="d_father" required ></label><label>आमाको नाम *<input id="d_mother" name="d_mother" required ></label><label>फोन नम्बर *<input id="d_phone" name="d_phone" required type="tel"></label><label>इमेल<input id="d_mail" name="d_mail" type="email" autocomplete="email"></label><label>कुन मितिमा अर्पण गर्न चाहनुहुन्छ? (DD-MM-YYYY)<input id="d_when" name="d_when" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" data-opt="1"></label><label>जन्मदर्ता प्रमाणपत्र<input id="d_cert" name="d_cert" type="file" accept="image/*,.pdf"></label>
+ </form></div>
+  <div class="card rpanel" id="rp-ded" hidden><h2 tabindex="-1">बाल अर्पण अनुरोध</h2><p class="small">* चिन्ह भएका ठाउँ भर्नैपर्छ।</p><form id="dedForm" novalidate>
+  <h3>बच्चाको विवरण</h3><label>बच्चाको पूरा नाम *<input id="d_name" name="d_name" required ></label><label>जन्म मिति (DD-MM-YYYY) *<input id="d_dob" name="d_dob" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" required></label><label>लिङ्ग<select id="d_sex" name="d_sex"><option value="">छान्नुहोस्</option><option>छोरा</option><option>छोरी</option></select></label><h3>आमाबुबा र सम्पर्क</h3><label>बुबाको नाम *<input id="d_father" name="d_father" required ></label><label>आमाको नाम *<input id="d_mother" name="d_mother" required ></label><label>फोन नम्बर *<input id="d_phone" name="d_phone" required type="tel"></label><label>इमेल<input id="d_mail" name="d_mail" type="email" autocomplete="email"></label><h3>अर्पण र कागजात</h3><label>कुन मितिमा अर्पण गर्न चाहनुहुन्छ? (DD-MM-YYYY)<input id="d_when" name="d_when" inputmode="numeric" maxlength="10" placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-(19|20)[0-9]{2}" data-date="1" data-opt="1"></label><label>जन्मदर्ता प्रमाणपत्र<input id="d_cert" name="d_cert" type="file" accept="image/*,.pdf"></label>
   <label class="chk"><input type="checkbox" id="ded_agree" name="ded_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
   <button class="btn" type="submit">अनुरोध पठाउनुहोस्</button>
   <div class="ok" id="dedOk" role="status"></div>
- </form></details>
+ </form></div>
+  <p class="small rnote">यो जानकारी तोकिएका अगुवाहरूले मात्र हेर्नुहुनेछ। कानुनले आवश्यक परेमा वा सरकारी निकायले माग गरेमा उपलब्ध गराउन सकिन्छ।</p>
  </div></div>
 </section>
 
@@ -614,7 +652,7 @@ footer form{max-width:440px}
    <h2>हामीलाई सन्देश पठाउनुहोस्</h2>
    <form id="contactForm" novalidate>
     <label>नाम *<input id="c_name" name="c_name" required></label>
-    <label>फोन वा इमेल *<input id="c_reach" name="c_reach" required></label>
+    <label>फोन नम्बर *<input id="c_reach" name="c_reach" required type="tel" autocomplete="tel"></label><label>इमेल<input id="c_mail" name="c_mail" type="email" autocomplete="email"></label>
     <label>सन्देश *<textarea id="c_msg" name="c_msg" required></textarea></label>
     <label class="chk"><input type="checkbox" id="c_agree" name="c_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
     <button class="btn" type="submit">सन्देश पठाउनुहोस्</button>
@@ -632,7 +670,7 @@ footer form{max-width:440px}
    <p>हरेक महिनाका कार्यक्रम र सूचना पाउनुहोस्।</p>
    <form id="newsForm" novalidate>
     <label>नाम<input id="n_name" name="n_name"></label>
-    <label>इमेल वा WhatsApp नम्बर *<input id="n_reach" name="n_reach" required></label>
+    <label>इमेल *<input id="n_reach" name="n_reach" required type="email" autocomplete="email"></label><label>WhatsApp नम्बर<input id="n_phone" name="n_phone" type="tel" autocomplete="tel"></label>
     <label class="chk"><input type="checkbox" id="n_agree" name="n_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
     <button class="btn" type="submit">पठाउनुहोस्</button>
     <div class="ok" id="newsOk" role="status"></div>
@@ -926,6 +964,13 @@ function wire(formId, okId, need, msg) {
  });
 }
 /* marriage request: one part at a time; a missed box opens its part */
+/* request page: pick one kind, its form opens below */
+document.querySelector('.rpick').addEventListener('click', e => {
+ const b = e.target.closest('button'); if (!b) return;
+ document.querySelectorAll('.rpick button').forEach(x => { const on = x === b; x.setAttribute('aria-expanded', on); $('rp-' + x.dataset.req).hidden = !on; });
+ const p = $('rp-' + b.dataset.req); p.querySelector('h2').focus({preventScroll: true});
+ p.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+});
 const steps = [...document.querySelectorAll('#marForm .mstep')];
 const showStep = n => steps.forEach((el, i) => el.classList.toggle('on', i === n));
 $('marForm').addEventListener('click', e => { const n = e.target.dataset.step; if (n === undefined) return; showStep(+n); $('marForm').scrollIntoView({block: 'start'}); });
@@ -937,7 +982,7 @@ wire('regForm', 'regOk', ['r_first','r_last','r_dob','r_marital','r_phone','r_ei
 $('r_dob').addEventListener('input', e => { if (e.inputType && e.inputType.startsWith('delete')) return; const d = e.target.value.replace(/\D/g, '').slice(0, 8); e.target.value = [d.slice(0, 2), d.slice(2, 4), d.slice(4)].filter(Boolean).join('-'); });
 wire('accForm', 'accOk', ["a_name","a_phone","acc_agree"], 'धन्यवाद! अगुवाहरूले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
 wire('bapForm', 'bapOk', ["b_name","b_dob","b_phone","b_faith","b_since","bap_agree"], 'धन्यवाद! अगुवाहरूले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
-wire('marForm', 'marOk', ["mg_name","mg_dob","mg_phone","mg_church","mg_pastor","mg_bapt","mg_parents","mg_family","mg_cert","mg_id","mb_name","mb_dob","mb_phone","mb_church","mb_pastor","mb_bapt","mb_parents","mb_family","mb_cert","mb_id","m_date","mar_agree"], 'धन्यवाद! अगुवाहरूले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
+wire('marForm', 'marOk', ["mg_name","mg_dob","mg_phone","mg_church","mg_pastor","mg_pphone","mg_bapt","mg_bchurch","mg_parents","mg_mother","mg_family","mg_cert","mg_id","mb_name","mb_dob","mb_phone","mb_church","mb_pastor","mb_pphone","mb_bapt","mb_bchurch","mb_parents","mb_mother","mb_family","mb_cert","mb_id","m_date","mar_agree"], 'धन्यवाद! अगुवाहरूले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
 wire('dedForm', 'dedOk', ["d_name","d_dob","d_father","d_mother","d_phone","d_when","ded_agree"], 'धन्यवाद! अगुवाहरूले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
 document.querySelectorAll('[data-date]').forEach(i => { if (i.id !== 'r_dob') i.addEventListener('input', e => { if (e.inputType && e.inputType.startsWith('delete')) return; const d = i.value.replace(/\D/g, '').slice(0, 8); i.value = [d.slice(0, 2), d.slice(2, 4), d.slice(4)].filter(Boolean).join('-'); }); });
 wire('serveForm', 'serveOk', ['s_name','s_phone','s_team','s_ok','s_agree'], 'धन्यवाद! टोलीका अगुवाले तपाईंलाई सम्पर्क गर्नुहुनेछ।');
