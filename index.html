@@ -1125,11 +1125,13 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) naviga
 /* small "install as app" notice. Android shows an install button; iPhone shows the two steps.
    Closing it is remembered on that phone. Never shown inside the installed app. */
 (() => {
- const KEY = 'nrncInstallClosed';
+ // remember only a tap on ×; installing must not hide the notice after an uninstall
+ const KEY = 'nrncInstallDismissed';
  const store = v => { try { if (v) localStorage.setItem(KEY, '1'); else return localStorage.getItem(KEY); } catch (e) {} };
  if (store() || navigator.standalone || matchMedia('(display-mode: standalone)').matches) return;
  let box, ask;
- const close = () => { box?.remove(); store(true); };
+ const hide = () => { box?.remove(); box = null; };
+ const close = () => { hide(); store(true); };
  const show = () => {
   if (box) return;
   box = document.createElement('div'); box.className = 'install';
@@ -1139,11 +1141,11 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) naviga
   box.querySelector('img').src = document.querySelector('.logo img').src;
   box.querySelector('span').textContent = ask ? 'फोनको स्क्रिनबाट सिधै खोल्नुहोस्।' : 'Share थिचेर “Add to Home Screen” छान्नुहोस्।';
   box.querySelector('.x').addEventListener('click', close);
-  box.querySelector('.btn')?.addEventListener('click', () => { ask.prompt(); close(); });
+  box.querySelector('.btn')?.addEventListener('click', () => { ask.prompt(); hide(); });
   document.body.append(box);
  };
  addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; setTimeout(show, 2500); });
- addEventListener('appinstalled', close);
+ addEventListener('appinstalled', hide);
  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
  if (ios) setTimeout(show, 2500);
 })();
