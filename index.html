@@ -49,12 +49,7 @@ nav.top a[aria-current],nav.top a:hover{color:var(--violet);text-shadow:0 0 .6px
 #menuPanel{display:none;border-top:1px solid var(--line);padding:4px var(--g) 16px;background:var(--card)}
 #menuPanel a{display:block;padding:12px 0;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}
 #menuPanel.open{display:block}
-nav.dock{position:fixed;bottom:0;left:0;right:0;z-index:20;display:none;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0)}
-nav.dock a{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 2px 4px;font-size:12px;color:var(--soft);text-decoration:none;min-height:58px}
-nav.dock svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-nav.dock a[aria-current]{color:var(--violet);font-weight:700}
 @media(max-width:1080px){nav.top,.bar>.btn{display:none}#menuBtn{display:block}}
-@media(max-width:900px){nav.dock{display:grid}footer{padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))!important}}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-align:center;min-height:52px;padding:8px 28px;border-radius:99px;font:inherit;font-weight:600;line-height:1.4;text-decoration:none;cursor:pointer;border:0;background:var(--grad);color:var(--white);box-shadow:0 8px 20px rgb(160 70 15/.25);transition:transform .2s var(--ease),filter .2s}
 .btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
@@ -253,7 +248,6 @@ h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}
 .tile p,.ev span,.ferr,.banner .theme{font-size:15px}
 .tile h3{line-height:1.45}
 .plain,.row p,.steps p,.faq p,#v-privacy .row p,.timeline p{max-width:65ch}
-nav.dock a{font-size:13px;line-height:1.5}
 .month .n,.svc .t,.ev span,input[inputmode=numeric]{font-variant-numeric:tabular-nums}
 .verse,.verse p,.verse blockquote{text-wrap:wrap}
 /* adapt pass */
@@ -265,13 +259,13 @@ nav.top{gap:12px}nav.top a{padding-inline:6px;text-align:center;min-width:44px}
 @media(orientation:landscape) and (max-height:500px){
 .banner.top .thero{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-areas:"word next" "more next";column-gap:20px;row-gap:12px;padding-top:10px;align-items:start}
 .banner.top h1.word{font-size:52px}.banner.top .verse{font-size:16px}.banner.top .float{align-self:center;padding:14px 16px}
-nav.dock a{padding-block:4px}header .bar{padding-block:6px}}
+header .bar{padding-block:6px}}
 .skip{position:fixed;left:12px;top:-80px;z-index:60;background:var(--white);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:10px 18px;box-shadow:var(--shadow)}
 .skip:focus{top:12px}main:focus,h1[tabindex]:focus,h1[tabindex]:focus-visible{outline:none}
 @media(max-width:400px){#v-events .sec.body{padding-inline:4px}#v-events .wrap{padding-inline:0}.cal-card{padding:12px 6px}.month{column-gap:0}}
 /* polish pass */
 #v-privacy .row p+p{margin-top:10px}
-#noticeList>p{padding:28px 20px;border:1px dashed var(--line);border-radius:var(--r)}
+#noticeList>p{margin:0 auto;max-width:none;text-align:center;padding:28px 20px;border:1px dashed var(--line);border-radius:var(--r)}
 html{caret-color:var(--violet)}a{text-underline-offset:4px}
 #transport .route{list-style:none;margin:8px 0 0;padding:0}
 #transport .route li{position:relative;padding:3px 0 3px 26px;line-height:1.6;border:0}
@@ -279,7 +273,7 @@ html{caret-color:var(--violet)}a{text-underline-offset:4px}
 #transport .route li:not(:last-child)::after{content:"";position:absolute;left:9px;top:1em;bottom:-.8em;width:2px;background:var(--line)}
 #transport .route li:first-child::before,#transport .route li:last-child::before{background:var(--violet)}
 #transport .route li:last-child{font-weight:700}
-#transport details>summary{min-height:36px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;list-style:none}
+#transport details>summary{min-height:44px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;list-style:none}
 #transport summary::-webkit-details-marker{display:none}#transport summary::before{content:none}
 #transport summary::after{content:"+";font-size:22px;color:var(--violet)}#transport details[open] summary::after{content:"−"}
 #transport .who{margin:10px 0 4px;padding:10px 14px;border-radius:14px;background:var(--tint-warm)}
@@ -328,10 +322,10 @@ footer{background:var(--card);border-top:1px solid var(--line);padding:clamp(48p
 footer h2{font-size:22px}
 footer form{max-width:440px}
 .about-foot p:last-child{margin-top:18px;font-size:14px}
-.fl{display:flex;gap:10px;flex-wrap:wrap}.fl a{text-decoration:none;padding:4px 0;white-space:nowrap}
-@media(max-width:900px){.fl{display:none}}
+.fl{display:flex;gap:4px 22px;flex-wrap:wrap}.fl a{text-decoration:none;padding:4px 0;white-space:nowrap}
+@media(max-width:900px){.fl{justify-content:center}.fl a{padding:10px 0}}
 
-.install{position:fixed;left:12px;right:12px;bottom:calc(70px + env(safe-area-inset-bottom,0px));z-index:25;display:flex;align-items:center;gap:12px;padding:10px 8px 10px 12px;background:var(--white);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 32px rgb(80 40 10/.18);max-width:420px;margin-inline:auto}
+.install{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:25;display:flex;align-items:center;gap:12px;padding:10px 8px 10px 12px;background:var(--white);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 32px rgb(80 40 10/.18);max-width:420px;margin-inline:auto}
 .install img{width:40px;height:40px;border-radius:50%;flex:none}
 .install p{margin:0;flex:1;font-size:14px;line-height:1.5}.install p b{display:block;font-size:15px}
 .install .btn{min-height:44px;padding:4px 14px;font-size:14px;flex:none}
@@ -340,9 +334,41 @@ footer form{max-width:440px}
 
 @media(prefers-reduced-motion:no-preference){
  html{scroll-behavior:smooth}
- #menuPanel.open,details[open] .more,.ok.show,.install{animation:rise .5s var(--ease)}
+ details[open] .more,.ok.show,.install{animation:rise .5s var(--ease)}
 }
 @keyframes rise{from{opacity:0;transform:translateY(14px)}}
+/* compact footer */
+footer{padding:28px var(--g)}
+footer h2{font-size:18px;margin:0}
+footer p{margin:6px 0 0;font-size:14px;line-height:1.6}
+footer .split{gap:28px}
+footer form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+footer form>:not(label),footer form>.chk{grid-column:1/-1}
+footer label{font-size:14px;gap:2px}footer input:not([type=checkbox]){min-height:44px;padding:6px 12px}
+footer form .btn{min-height:44px;padding:6px 16px}
+footer .social a{width:44px;height:44px}
+footer .about-foot .privline{margin-top:6px}
+.about-foot .fl{justify-content:flex-start;gap:0 16px;margin-top:6px;font-size:14px}.about-foot .fl a{padding:6px 0}
+.about-foot p:last-child{margin-top:6px}
+footer .split>[hidden]+* .fl{justify-content:center}
+/* responsive pass */
+#menuPanel.open{max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow-y:auto;overscroll-behavior:contain}
+@media(orientation:landscape) and (max-height:600px){#menuPanel.open{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;align-content:start}}
+@media(min-width:700px){#v-serve ul.teams{grid-template-columns:repeat(3,minmax(0,1fr))}.teams h2{font-size:19px;padding:0 16px}.teams p{padding:0 16px}}
+@media(max-width:359px){.rpick{grid-template-columns:minmax(0,1fr)}}
+/* phone menu opens over the page */
+#menuPanel.open{position:absolute;top:100%;left:0;right:0;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+#scrim{display:none;position:fixed;inset:0;z-index:5;background:rgba(36,18,10,.45)}
+header:has(#menuPanel.open)+#scrim{display:block}
+html:has(#menuPanel.open){overflow:hidden}
+@media(min-width:1081px){#menuPanel.open{display:none}header:has(#menuPanel.open)+#scrim{display:none}html:has(#menuPanel.open){overflow:auto}}
+/* menu button becomes an X, panel drops from the header */
+#menuBtn[aria-expanded="true"]{position:relative;font-size:0;width:44px;padding:0}
+#menuBtn[aria-expanded="true"]::before,#menuBtn[aria-expanded="true"]::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:2px;margin-top:-1px;border-radius:2px;background:var(--ink);transform:rotate(45deg)}
+#menuBtn[aria-expanded="true"]::after{transform:rotate(-45deg)}
+@media(prefers-reduced-motion:no-preference){#menuPanel.open{animation:drop .2s var(--ease)}header:has(#menuPanel.open)+#scrim{animation:fade .2s ease-out}}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}}
+@keyframes fade{from{opacity:0}}
 </style>
 </head>
 <body>
@@ -356,6 +382,7 @@ footer form{max-width:440px}
  </div>
  <div id="menuPanel"></div>
 </header>
+<div id="scrim" aria-hidden="true"></div>
 
 <main id="main" tabindex="-1">
 <!-- HOME -->
@@ -373,7 +400,7 @@ footer form{max-width:440px}
 
  <div class="sec" style="padding-top:0"><div class="bento">
   <a class="tile wide" href="#start"><img data-p="hands" alt=""><h3>पहिलो पटक आउँदै हुनुहुन्छ?</h3><p>आउनु अघि यी चार कुरा हेर्नुहोस्।</p></a>
-  <a class="tile wide bring" href="#guest"><img data-p="bible" alt=""><h3>परिचय पठाउनुहोस्</h3><p>आफ्नो वा साथमा ल्याउने अतिथिको परिचय।</p></a>
+  <a class="tile wide" href="#guest"><img data-p="bible" alt=""><h3>परिचय पठाउनुहोस्</h3><p>आफ्नो वा साथमा ल्याउने अतिथिको परिचय।</p></a>
   <a class="tile" href="#prayer"><img data-p="pray" alt=""><h3>प्रार्थना अनुरोध</h3><p>हामी तपाईंको लागि प्रार्थना गरौँ।</p></a>
   <a class="tile" href="#serve"><img data-p="music" alt=""><h3>सेवामा जोडिनुहोस्</h3><p>आराधना, अशर र जवान सेवा।</p></a>
   <a class="tile" href="#events"><img data-p="youth" alt=""><h3>कार्यक्रम</h3><p>कुन दिन के कार्यक्रम छ, हेर्नुहोस्।</p></a>
@@ -670,7 +697,7 @@ footer form{max-width:440px}
    <p>हरेक महिनाका कार्यक्रम र सूचना पाउनुहोस्।</p>
    <form id="newsForm" novalidate>
     <label>नाम<input id="n_name" name="n_name"></label>
-    <label>इमेल *<input id="n_reach" name="n_reach" required type="email" autocomplete="email"></label><label>WhatsApp नम्बर<input id="n_phone" name="n_phone" type="tel" autocomplete="tel"></label>
+    <label>इमेल *<input id="n_reach" name="n_reach" required type="email" autocomplete="email"></label>
     <label class="chk"><input type="checkbox" id="n_agree" name="n_agree" required> <span>मैले <a href="#privacy">गोपनीयता नीति</a> पढेको छु र सहमत छु। *</span></label>
     <button class="btn" type="submit">पठाउनुहोस्</button>
     <div class="ok" id="newsOk" role="status"></div>
@@ -688,7 +715,6 @@ footer form{max-width:440px}
  </div>
 </footer>
 
-<nav class="dock" id="dock" aria-label="मुख्य मेनु"></nav>
 
 <script>{const P={"p-som":"img/p-som.jpg","p-gopal":"img/p-gopal.jpg","p-sunil":"img/p-sunil.jpg","p-ujjal":"img/p-ujjal.jpg","p-kamal":"img/p-kamal.jpg","p-ratan":"img/p-ratan.jpg","hands":"img/hands.webp","bible":"img/bible.webp","pray":"img/pray.webp","music":"img/music.jpg","youth":"img/youth.jpg","dawn":"img/dawn.jpg"};window.loadPics=()=>document.querySelectorAll('.view.on img[data-p]:not([src])').forEach(i=>{i.loading='lazy';i.decoding='async';i.src=P[i.dataset.p]});loadPics();}</script>
 <script>
@@ -715,7 +741,7 @@ const views = [
 ];
 $('topnav').innerHTML = views.map(([k,l]) => `<a href="#${k}" data-v="${k}">${l}</a>`).join('');
 $('menuPanel').innerHTML = views.map(([k,l]) => `<a href="#${k}" data-v="${k}">${l}</a>`).join('');
-$('footLinks').innerHTML = views.map(([k,l]) => `<a href="#${k}">${l}</a>`).join(' · ');
+$('footLinks').innerHTML = views.map(([k,l]) => `<a href="#${k}">${l}</a>`).join('');
 const ic = {
  home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
  start:'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
@@ -723,10 +749,13 @@ const ic = {
  events:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
  contact:'<path d="M4 5h16v11H8l-4 4z"/>'
 };
-const dockItems = [['home','गृह'],['start','पहिलो पटक'],['prayer','प्रार्थना'],['events','कार्यक्रम'],['contact','सम्पर्क']];
-$('dock').innerHTML = dockItems.map(([k,l]) => `<a href="#${k}" data-v="${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg>${l}</a>`).join('');
 
 const menuBtn = $('menuBtn'), panel = $('menuPanel');
+addEventListener('click', e => {
+ const a = e.target.closest('a[href^="#"]');
+ if (a && a.getAttribute('href') === (location.hash || '#home') && !a.classList.contains('skip')) { e.preventDefault(); route(); }
+ else if (panel.classList.contains('open') && !e.target.closest('header')) { panel.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
+});
 menuBtn.addEventListener('click', () => {
  const o = panel.classList.toggle('open');
  menuBtn.setAttribute('aria-expanded', o);
@@ -742,7 +771,8 @@ function route() {
  document.querySelectorAll('[data-s]').forEach(a => a.dataset.s === (guest ? 'guest' : 'start') ? a.setAttribute('aria-current','true') : a.removeAttribute('aria-current'));
  document.querySelectorAll('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + v));
  document.querySelectorAll('[data-v]').forEach(a => a.dataset.v === v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
- $('newsCol').hidden = !['home','start','notices'].includes(v) || guest;
+ // newsletter only on pages that have no other form
+ $('newsCol').hidden = !['home','start','events','about','notices','privacy'].includes(v) || guest;
  panel.classList.remove('open');
  menuBtn.setAttribute('aria-expanded', 'false');
  window.loadPics && loadPics();
@@ -905,7 +935,14 @@ drawCal();
 
 /* guest intro */
 const gSel = $('g_date');
-gSel.innerHTML = upcoming(6).map(u => `<option value="${u.dt.getUTCFullYear()}-${u.dt.getUTCMonth()+1}-${u.dt.getUTCDate()}-${u.s.d}">${dateLabel(u.dt, u.off)} · ${part(u.s.s[0])} ${clock(...u.s.s)}</option>`).join('');
+const fillDates = () => { const keep = gSel.value, html = upcoming(6).map(u => `<option value="${u.dt.getUTCFullYear()}-${u.dt.getUTCMonth()+1}-${u.dt.getUTCDate()}-${u.s.d}">${dateLabel(u.dt, u.off)} · ${part(u.s.s[0])} ${clock(...u.s.s)}</option>`).join(''); gSel.innerHTML = html; if ([...gSel.options].some(o => o.value === keep)) gSel.value = keep; };
+fillDates();
+let drawnDay = today().getTime();
+document.addEventListener('visibilitychange', () => {
+ if (document.hidden) return;
+ showNext(); fillDates();
+ if (today().getTime() !== drawnDay) { drawnDay = today().getTime(); picked = today(); drawCal(); }
+});
 function whoIsIt() {
  const self = $('g_self').checked;
  $('g_byRow').hidden = self;
@@ -913,8 +950,6 @@ function whoIsIt() {
 }
 $('guestForm').addEventListener('change', e => { if (e.target.name === 'g_who') whoIsIt(); });
 $('guestForm').addEventListener('reset', () => setTimeout(whoIsIt));
-// the home page link is for someone bringing a guest
-document.querySelector('a.bring').addEventListener('click', () => { $('g_other').checked = true; whoIsIt(); });
 whoIsIt();
 
 /* WhatsApp: put the church number here, digits only with country code (9715XXXXXXXX) */
@@ -932,31 +967,61 @@ document.querySelectorAll('.wa').forEach(b => b.addEventListener('click', () => 
 /* forms: preview only, nothing is sent or stored yet. Backend comes later: make sendForm() return true only after the data is really received, then set CONNECTED = true. */
 const CONNECTED = false;
 async function sendForm(form) { return false; }
+/* checks: empty, phone, email, Emirates ID, real dates (birth not in the future, planned days not in the past) */
+const enDigits = v => v.replace(/[०-९]/g, c => '०१२३४५६७८९'.indexOf(c));
+const realDate = v => {
+ const m = /^(\d\d)-(\d\d)-(\d{4})$/.exec(enDigits(v.trim())); if (!m || +m[3] < 1900) return null;
+ const t = Date.UTC(+m[3], m[2] - 1, +m[1]), d = new Date(t);
+ return d.getUTCDate() === +m[1] && d.getUTCMonth() === m[2] - 1 ? t : null;
+};
+const ageOn = v => { const t = realDate(v); return t === null ? null : (dayStart(uae()) - t) / (365.25 * 864e5); };
+function problem(el, needed) {
+ if (el.closest('[hidden]')) return false;
+ if (el.type === 'checkbox') return needed && !el.checked ? true : false;
+ if (el.type === 'file') return needed && !el.files.length ? true : false;
+ const v = el.value.trim();
+ if (!v) return needed;
+ if (el.type === 'tel') { const d = enDigits(v); if (!/^\+?[\d\s()-]+$/.test(d) || d.replace(/\D/g, '').length < 7) return true; }
+ if (el.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return true;
+ if (el.id === 'r_eid') return !el.checkValidity();
+ if (el.dataset.date || el.id === 'r_dob') {
+  const t = realDate(v), now = dayStart(uae());
+  if (t === null) return true;
+  if (/dob$/.test(el.id) && t > now) return true;
+  if ((el.id === 'm_date' || el.id === 'd_when') && t < now) return true;
+ }
+ return false;
+}
 function wire(formId, okId, need, msg) {
  const f = $(formId), ok = $(okId);
  const clear = el => {
-  el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby');
-  $(el.id + '_err')?.remove();
-  if (!f.querySelector('[aria-invalid]') && ok.classList.contains('err')) ok.classList.remove('show', 'err');
+  el.removeAttribute('aria-invalid');
  };
- f.addEventListener('input', e => { if (e.target.hasAttribute('aria-invalid')) clear(e.target); });
+ // check some boxes (all by default); marks the wrong ones and returns false if any
+ f.check = only => {
+  const needed = new Set(need);
+  // under 18 asking for baptism: a parent or guardian's name and phone are required
+  if (formId === 'bapForm' && ageOn($('b_dob').value) !== null && ageOn($('b_dob').value) < 18) needed.add('b_guard').add('b_gphone');
+  const all = [...f.querySelectorAll('input[id], select[id], textarea[id]')].filter(el => !only || only.contains(el));
+  all.forEach(clear);
+  const miss = all.filter(el => problem(el, needed.has(el.id)));
+  // wrong boxes are only outlined in red; no message text
+  miss.forEach(el => el.setAttribute('aria-invalid', 'true'));
+  if (!miss.length) { ok.classList.remove('show', 'err'); return true; }
+  ok.classList.remove('show', 'err');
+  miss[0].dispatchEvent(new CustomEvent('reveal', {bubbles: true})); miss[0].focus();
+  return false;
+ };
+ f.addEventListener('input', e => {
+  if (e.target.hasAttribute('aria-invalid')) clear(e.target);
+  if (!ok.classList.contains('err')) ok.classList.remove('show'); // an old thank-you goes when a new entry starts
+ });
  f.addEventListener('submit', async e => {
   e.preventDefault();
-  need.forEach(id => clear($(id)));
-  const miss = need.filter(id => !$(id).closest('[hidden]') && !($(id).dataset.opt && !$(id).value.trim()) && ($(id).pattern && $(id).value && !$(id).checkValidity() || !($(id).type === 'checkbox' ? $(id).checked : $(id).value.trim())));
-  if (miss.length) {
-   miss.forEach(id => {
-    const el = $(id), m = document.createElement('span');
-    m.id = id + '_err'; m.className = 'ferr';
-    m.textContent = el.pattern && el.value ? (el.dataset.opt || el.dataset.date ? 'मिति DD-MM-YYYY मा लेख्नुहोस्।' : 'Emirates ID का १५ अंक 784-XXXX-XXXXXXX-X जसरी लेख्नुहोस्।') : el.type === 'checkbox' ? 'पठाउन यो कोठामा ठीक चिह्न लगाउनुहोस्।' : 'यो ठाउँ भर्नुहोस्।';
-    el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', m.id);
-    (el.type === 'checkbox' ? el.closest('label') : el).after(m);
-   });
-   ok.textContent = 'पठाउन सकिएन। रातो चिह्न भएका ठाउँ हेर्नुहोस्।';
-   ok.classList.add('show', 'err'); $(miss[0]).dispatchEvent(new CustomEvent('reveal', {bubbles: true})); $(miss[0]).focus(); return;
-  }
+  if (!f.check()) return;
   if (!CONNECTED || await sendForm(f)) {
    ok.classList.remove('err'); ok.textContent = msg; f.reset();
+   if (formId === 'marForm') { showStep(0); steps[0].append(ok); ok.classList.add('show'); f.scrollIntoView({block: 'start'}); return; }
   } else {
    ok.textContent = 'पठाउन सकिएन। फेरि प्रयास गर्नुहोस्।'; ok.classList.add('err');
   }
@@ -973,7 +1038,13 @@ document.querySelector('.rpick').addEventListener('click', e => {
 });
 const steps = [...document.querySelectorAll('#marForm .mstep')];
 const showStep = n => steps.forEach((el, i) => el.classList.toggle('on', i === n));
-$('marForm').addEventListener('click', e => { const n = e.target.dataset.step; if (n === undefined) return; showStep(+n); $('marForm').scrollIntoView({block: 'start'}); });
+$('marForm').addEventListener('click', e => {
+ const n = e.target.dataset.step; if (n === undefined) return;
+ const cur = steps.findIndex(el => el.classList.contains('on'));
+ if (+n > cur && !$('marForm').check(steps[cur])) return;
+ $('marOk').classList.remove('show', 'err'); $('marForm').append($('marOk'));
+ showStep(+n); $('marForm').scrollIntoView({block: 'start'});
+});
 $('marForm').addEventListener('reveal', e => showStep(steps.findIndex(el => el.contains(e.target))));
 wire('guestForm', 'guestOk', ['g_name','g_by','g_agree'], 'धन्यवाद! परिचय आराधना संगति अघि मञ्चबाट पढिनेछ।');
 wire('prayerForm', 'prayerOk', ['p_name','p_text','p_agree'], 'धन्यवाद! हामी तपाईंका लागि प्रार्थना गर्नेछौँ।');
