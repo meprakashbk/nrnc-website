@@ -383,6 +383,14 @@ footer [aria-invalid=true]{border-color:#ff9c8f;outline:2px solid #ff9c8f}
 .people li{background:none;border:0;box-shadow:none;border-radius:0;padding:0}
 .people img{width:88px;height:88px;aspect-ratio:auto;border-radius:50%;object-position:50% 20%;margin:0 auto 8px;border:1px solid var(--line)}
 @media(min-width:700px){.people{grid-template-columns:repeat(6,minmax(0,1fr));max-width:840px}.people img{width:104px;height:104px}}
+/* footer always reaches the bottom, also on short pages and when a phone bounces past the end */
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+main{flex:1 0 auto;width:100%;box-sizing:border-box}
+footer{box-shadow:0 50vh 0 #2b160d}
+/* home: transport heading; answers line up under their question; errors readable on the dark footer */
+.card h3.bus-t{font-size:17px;line-height:1.6;margin:18px 0 4px}.bus-t+p{margin-top:0}
+.faq details p{text-align:left;max-width:none;margin:0;padding-left:calc(20px + 1.1em)}
+footer .ferr,footer .ok.err{color:#ffb4a8}
 </style>
 </head>
 <body>
@@ -413,9 +421,9 @@ footer [aria-invalid=true]{border-color:#ff9c8f;outline:2px solid #ff9c8f}
  <div class="sec"><div class="head"><h2>आराधना संगतिको समय</h2></div><ul class="svc" id="homeTimes"></ul></div>
 
  <div class="sec" style="padding-top:0"><div class="bento">
-  <a class="tile wide" href="#start"><img data-p="hands" alt=""><h3>पहिलो पटक आउँदै हुनुहुन्छ?</h3><p>आउनु अघि यी चार कुरा हेर्नुहोस्।</p></a>
+  <a class="tile wide" href="#start"><img data-p="hands" alt=""><h3>पहिलो पटक आउँदै हुनुहुन्छ?</h3><p>आउनु अघि यी चार कुराहरू हेर्नुहोस्।</p></a>
   <a class="tile wide" href="#guest"><img data-p="bible" alt=""><h3>परिचय पठाउनुहोस्</h3><p>आफ्नो वा साथमा ल्याउने अतिथिको परिचय।</p></a>
-  <a class="tile" href="#prayer"><img data-p="pray" alt=""><h3>प्रार्थना अनुरोध</h3><p>हामी तपाईंको लागि प्रार्थना गरौँ।</p></a>
+  <a class="tile" href="#prayer"><img data-p="pray" alt=""><h3>प्रार्थना अनुरोध</h3><p>हामी तपाईंको निम्ति प्रार्थना गर्छौं।</p></a>
   <a class="tile" href="#serve"><img data-p="music" alt=""><h3>सेवामा जोडिनुहोस्</h3><p>आराधना, अशर र जवान सेवा।</p></a>
   <a class="tile" href="#events"><img data-p="youth" alt=""><h3>कार्यक्रम</h3><p>कुन दिन के कार्यक्रम छ, हेर्नुहोस्।</p></a>
  </div></div>
@@ -424,7 +432,8 @@ footer [aria-invalid=true]{border-color:#ff9c8f;outline:2px solid #ff9c8f}
 
  <div class="sec"><div class="split">
   <div class="card"><h2>मण्डली कहाँ छ?</h2><address><b>न्यू रिभाइभल नेपाली चर्च</b><br><b>Brethren Church Center</b><br>अल अहलिया अस्पताल (Al Ahalia Hospital)&nbsp;नजिक<br>वर्कर भिलेज (Worker Village), मुशाफा, अबुधाबी</address>
-   <p class="soft">अबुधाबी सिटी, खलिफा सिटी, आइक्याड (ICAD), शाबिया / MBZ, चाइना क्याम्प, अल राइस क्याम्प, सलाम सिटी, बनियास, शखबूत र रियाद सिटीबाट मण्डलीको गाडीको व्यवस्था छ। <a href="#start">गाडीका ठाउँहरू हेर्नुहोस्</a></p>
+   <h3 class="bus-t">निम्न स्थानहरूबाट निःशुल्क यातायातको व्यवस्था गरिएको छ।</h3>
+   <p class="soft">अबुधाबी सिटी, खलिफा सिटी, आइक्याड (ICAD), शाबिया / MBZ, चाइना क्याम्प, अल राइस क्याम्प, सलाम सिटी, बनियास, शखबूत र रियाद सिटी। <a href="#start">गाडीका ठाउँहरू हेर्नुहोस्</a></p>
    <div class="btns"><a class="btn" href="https://maps.app.goo.gl/6E2z7W5yoVV7CEKm6" target="_blank" rel="noopener">नक्सा हेर्नुहोस्</a><button type="button" class="btn o wa">WhatsApp मा सोध्नुहोस्</button><button type="button" class="btn o" id="invite">साथीलाई निम्तो पठाउनुहोस्</button></div>
   </div>
   <div class="card"><h2>सूचना</h2><ul class="plain" id="homeNotices"></ul><p class="after"><a href="#notices">सबै सूचना हेर्नुहोस्</a></p></div>
@@ -441,11 +450,11 @@ footer [aria-invalid=true]{border-color:#ff9c8f;outline:2px solid #ff9c8f}
 <!-- START GUIDE -->
 <section class="view" id="v-start">
  <nav class="switch seg" aria-label="पहिलो पटक">
-  <a href="#start" data-s="start">पहिलो पटक आउने</a>
+  <a href="#start" data-s="start">पहिलो पटक?</a>
   <a href="#guest" data-s="guest">परिचय पठाउनुहोस्</a>
  </nav>
  <div id="p-start">
-  <div class="page-head"><h1>NRNC मा पहिलो पटक आउँदै हुनुहुन्छ?</h1><p class="lead">तपाईंलाई स्वागत छ। आउनु अघि यी चार कुरा हेर्नुहोस्।</p></div>
+  <div class="page-head"><h1>NRNC मा पहिलो पटक आउँदै हुनुहुन्छ?</h1><p class="lead">आउनु अघि यी चार कुराहरू हेर्नुहोस्।</p></div>
   <div class="sec body"><div class="wrap narrow">
   <img class="pagephoto" data-p="bible" alt="खुला बाइबल">
   <ol class="steps">
@@ -494,7 +503,7 @@ footer [aria-invalid=true]{border-color:#ff9c8f;outline:2px solid #ff9c8f}
 
 <!-- PRAYER -->
 <section class="view" id="v-prayer">
- <div class="page-head"><h1>प्रार्थना अनुरोध</h1><p class="lead">हामी तपाईंको लागि के प्रार्थना गरौँ? पास्टर र प्रार्थना टोलीले प्रार्थना गर्नुहुनेछ।</p></div>
+ <div class="page-head"><h1>प्रार्थना अनुरोध</h1><p class="lead">तपाईंको प्रार्थनाको विषय हामी कहाँ पठाउनुहोस्। पास्टर र प्रार्थना टोलीले प्रार्थना गर्नुहुनेछ।</p></div>
  <div class="sec body"><img class="pagephoto" data-p="pray" alt="खुला बाइबलमाथि प्रार्थनामा जोडिएका हात"><div class="wrap form-wrap"><div class="card"><form id="prayerForm" novalidate>
    <label>तपाईंको नाम *<input id="p_name" name="p_name" autocomplete="name" required></label>
    <label>कुन विषय हो?<select id="p_type" name="p_type"><option>स्वास्थ्य</option><option>परिवार</option><option>काम वा भिसा</option><option>आत्मिक जीवन</option><option>धन्यवाद र गवाही</option><option>अन्य</option></select></label>
@@ -995,26 +1004,28 @@ const realDate = v => {
 };
 const ageOn = v => { const t = realDate(v); return t === null ? null : (dayStart(uae()) - t) / (365.25 * 864e5); };
 function problem(el, needed) {
- if (el.closest('[hidden]')) return false;
- if (el.type === 'checkbox') return needed && !el.checked ? true : false;
- if (el.type === 'file') return needed && !el.files.length ? true : false;
+ if (el.closest('[hidden]')) return '';
+ if (el.type === 'checkbox') return needed && !el.checked ? 'पठाउन यो कोठामा ठीक चिह्न लगाउनुहोस्।' : '';
+ if (el.type === 'file') return needed && !el.files.length ? 'यहाँ फाइल छान्नुहोस्।' : '';
  const v = el.value.trim();
- if (!v) return needed;
- if (el.type === 'tel') { const d = enDigits(v); if (!/^\+?[\d\s()-]+$/.test(d) || d.replace(/\D/g, '').length < 7) return true; }
- if (el.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return true;
- if (el.id === 'r_eid') return !el.checkValidity();
+ if (!v) return needed ? 'यो ठाउँ भर्नुहोस्।' : '';
+ if (el.type === 'tel') { const d = enDigits(v); if (!/^\+?[\d\s()-]+$/.test(d) || d.replace(/\D/g, '').length < 7) return 'सही फोन नम्बर लेख्नुहोस्।'; }
+ if (el.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return 'सही इमेल लेख्नुहोस्।';
+ if (el.id === 'r_eid') return el.checkValidity() ? '' : 'Emirates ID का १५ अंक 784-XXXX-XXXXXXX-X जसरी लेख्नुहोस्।';
  if (el.dataset.date || el.id === 'r_dob') {
   const t = realDate(v), now = dayStart(uae());
-  if (t === null) return true;
-  if (/dob$/.test(el.id) && t > now) return true;
-  if ((el.id === 'm_date' || el.id === 'd_when') && t < now) return true;
+  if (t === null) return 'सही मिति DD-MM-YYYY मा लेख्नुहोस्।';
+  if (/dob$/.test(el.id) && t > now) return 'जन्म मिति आजभन्दा अगाडिको हुन सक्दैन।';
+  if ((el.id === 'm_date' || el.id === 'd_when') && t < now) return 'आज वा त्यसपछिको मिति लेख्नुहोस्।';
  }
- return false;
+ return '';
 }
 function wire(formId, okId, need, msg) {
  const f = $(formId), ok = $(okId);
  const clear = el => {
-  el.removeAttribute('aria-invalid');
+  el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby');
+  $(el.id + '_err')?.remove();
+  if (!f.querySelector('[aria-invalid]') && ok.classList.contains('err')) ok.classList.remove('show', 'err');
  };
  // check some boxes (all by default); marks the wrong ones and returns false if any
  f.check = only => {
@@ -1023,12 +1034,16 @@ function wire(formId, okId, need, msg) {
   if (formId === 'bapForm' && ageOn($('b_dob').value) !== null && ageOn($('b_dob').value) < 18) needed.add('b_guard').add('b_gphone');
   const all = [...f.querySelectorAll('input[id], select[id], textarea[id]')].filter(el => !only || only.contains(el));
   all.forEach(clear);
-  const miss = all.filter(el => problem(el, needed.has(el.id)));
-  // wrong boxes are only outlined in red; no message text
-  miss.forEach(el => el.setAttribute('aria-invalid', 'true'));
-  if (!miss.length) { ok.classList.remove('show', 'err'); return true; }
-  ok.classList.remove('show', 'err');
-  miss[0].dispatchEvent(new CustomEvent('reveal', {bubbles: true})); miss[0].focus();
+  const miss = all.map(el => [el, problem(el, needed.has(el.id))]).filter(x => x[1]);
+  miss.forEach(([el, text]) => {
+   const m = document.createElement('span');
+   m.id = el.id + '_err'; m.className = 'ferr'; m.textContent = text;
+   el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', m.id);
+   (el.type === 'checkbox' ? el.closest('label') : el).after(m);
+  });
+  if (!miss.length) return true;
+  ok.textContent = 'पठाउन सकिएन। रातो चिह्न भएका ठाउँ हेर्नुहोस्।';
+  ok.classList.add('show', 'err'); miss[0][0].dispatchEvent(new CustomEvent('reveal', {bubbles: true})); miss[0][0].focus();
   return false;
  };
  f.addEventListener('input', e => {
