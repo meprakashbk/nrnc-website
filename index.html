@@ -855,6 +855,11 @@ const samples = [
  ['रमेश लामा', '050 000 0006', ['Riyadh City','Shakhbout City','Baniyas Court','Capital Mall']]
 ];
 $('transport').innerHTML = areas.map((a, i) => `<li><details name="area"><summary>${a}</summary><div class="stopbox"><ol class="route" aria-label="${a} को मार्ग">${[...samples[i][2], 'मण्डली'].map(p => `<li>${p}</li>`).join('')}</ol><p class="who">सम्पर्क व्यक्ति: <b>${samples[i][0]}</b><a href="tel:${samples[i][1].replace(/\s/g, '')}">${samples[i][1]}</a></p></div></details></li>`).join('');
+// computers show the first route straight away; phones start with every area closed
+const wide = matchMedia('(min-width:700px)');
+const showRoute = () => $('transport').querySelectorAll('details').forEach((d, i) => d.open = wide.matches && !i);
+wide.addEventListener('change', showRoute);
+showRoute();
 
 const fellows = [
  ['जवान संगति','महिनाको चौथो शनिबार','दिउँसो ३:०० – ५:००'],
